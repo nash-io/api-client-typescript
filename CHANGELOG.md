@@ -2,7 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
-## Unreleased
+<a name="7.0.0"></a>
+# [7.0.0](https://github.com/nash-io/api-client-typescript/compare/v6.4.30...v7.0.0) (2026-12-08)
+
+### Bug Fixes
+
+* **deps:** bump bitcoinjs-lib to 5.2.1 incl. transitive nash-protocol copy ([#133](https://github.com/nash-io/api-client-typescript/issues/133)) ([22cf0f2](https://github.com/nash-io/api-client-typescript/commit/22cf0f2))
 
 ### Breaking changes
 
