@@ -1,304 +1,183 @@
-<!doctype html>
-<html class="default no-js">
-<head>
-	<meta charset="utf-8">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<title>@neon-exchange/api-client-typescript - v6.4.26</title>
-	<meta name="description" content="">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<link rel="stylesheet" href="assets/css/main.css">
-</head>
-<body>
-<header>
-	<div class="tsd-page-toolbar">
-		<div class="container">
-			<div class="table-wrap">
-				<div class="table-cell" id="tsd-search" data-index="assets/js/search.js" data-base=".">
-					<div class="field">
-						<label for="tsd-search-field" class="tsd-widget search no-caption">Search</label>
-						<input id="tsd-search-field" type="text" />
-					</div>
-					<ul class="results">
-						<li class="state loading">Preparing search index...</li>
-						<li class="state failure">The search index is not available</li>
-					</ul>
-					<a href="index.html" class="title">@neon-exchange/api-client-typescript - v6.4.26</a>
-				</div>
-				<div class="table-cell" id="tsd-widgets">
-					<div id="tsd-filter">
-						<a href="#" class="tsd-widget options no-caption" data-toggle="options">Options</a>
-						<div class="tsd-filter-group">
-							<div class="tsd-select" id="tsd-filter-visibility">
-								<span class="tsd-select-label">All</span>
-								<ul class="tsd-select-list">
-									<li data-value="public">Public</li>
-									<li data-value="protected">Public/Protected</li>
-									<li data-value="private" class="selected">All</li>
-								</ul>
-							</div>
-							<input type="checkbox" id="tsd-filter-inherited" checked />
-							<label class="tsd-widget" for="tsd-filter-inherited">Inherited</label>
-						</div>
-					</div>
-					<a href="#" class="tsd-widget menu no-caption" data-toggle="menu">Menu</a>
-				</div>
-			</div>
-		</div>
-	</div>
-	<div class="tsd-page-title">
-		<div class="container">
-			<ul class="tsd-breadcrumb">
-				<li>
-					<a href="globals.html">Globals</a>
-				</li>
-			</ul>
-			<h1>@neon-exchange/api-client-typescript - v6.4.26</h1>
-		</div>
-	</div>
-</header>
+<!DOCTYPE html><html class="default" lang="en" data-base="./"><head><meta charset="utf-8"/><meta http-equiv="x-ua-compatible" content="IE=edge"/><title>@neon-exchange/api-client-typescript - v7.0.0</title><meta name="description" content="Documentation for @neon-exchange/api-client-typescript"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="assets/style.css"/><link rel="stylesheet" href="assets/highlight.css"/><script defer src="assets/main.js"></script><script async src="assets/icons.js" id="tsd-icons-script"></script><script async src="assets/search.js" id="tsd-search-script"></script><script async src="assets/navigation.js" id="tsd-nav-script"></script><script async src="assets/hierarchy.js" id="tsd-hierarchy-script"></script></head><body><script>document.documentElement.dataset.theme = localStorage.getItem("tsd-theme") || "os";document.body.style.display="none";setTimeout(() => window.app?app.showPage():document.body.style.removeProperty("display"),500)</script><header class="tsd-page-toolbar">
+<div class="tsd-toolbar-contents container"><a href="index.html" class="title">@neon-exchange/api-client-typescript - v7.0.0</a>
+<div id="tsd-toolbar-links"></div><button id="tsd-search-trigger" class="tsd-widget" aria-label="Search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-search"></use></svg></button><dialog id="tsd-search" aria-label="Search"><input role="combobox" id="tsd-search-input" aria-controls="tsd-search-results" aria-autocomplete="list" aria-expanded="true" autocapitalize="off" autocomplete="off" placeholder="Search the docs" maxLength="100"/>
+<ul role="listbox" id="tsd-search-results"></ul>
+<div id="tsd-search-status" aria-live="polite" aria-atomic="true">
+<div>Preparing search index...</div></div></dialog><a href="#" class="tsd-widget menu" id="tsd-toolbar-menu-trigger" data-toggle="menu" aria-label="Menu"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-menu"></use></svg></a></div></header>
 <div class="container container-main">
-	<div class="row">
-		<div class="col-8 col-content">
-			<div class="tsd-panel tsd-typography">
-				<a href="#api-client-typescript" id="api-client-typescript" style="color: inherit; text-decoration: none;">
-					<h1>api-client-typescript</h1>
-				</a>
-				<p>Official TypeScript client for interacting with the <a href="https://nash.io/">Nash Exchange</a>.</p>
-				<ul>
-					<li><a href="https://github.com/nash-io/api-client-typescript">Github repository</a></li>
-					<li><a href="https://nash-io.github.io/api-client-typescript">Documentation</a></li>
-				</ul>
-				<p>To test your integrations, Nash provides a public sandbox environment at <a href="https://app.sandbox.nash.io">https://app.sandbox.nash.io</a>.</p>
-				<p>NOTE: In sandbox, testnet funds are automatically sent to new accounts. The sandbox environment is reset every couple of days.</p>
-				<a href="#installation" id="installation" style="color: inherit; text-decoration: none;">
-					<h2>Installation</h2>
-				</a>
-				<p>Requires usage of Node 14 or greater.</p>
-				<pre><code class="language-sh">yarn add @neon-exchange/api-client-typescript</code></pre>
-				<a href="#getting-started" id="getting-started" style="color: inherit; text-decoration: none;">
-					<h2>Getting started</h2>
-				</a>
-				<p>To get started you need to create an API key. You can find instructions on how to do so further down in this Readme.
-				Remember, API Keys contain sensitive infomation, if you are using version control be careful not to store the key in the repository.</p>
-				<a href="#api-compatibility" id="api-compatibility" style="color: inherit; text-decoration: none;">
-					<h2>API Compatibility</h2>
-				</a>
-				<p>Versions 6 and above include a change to order placement logic. The previous order placement logic will no longer be compatible with the exchange, so it is highly recommended to upgrade to version 6 or higher as previous versions will be deprecated.</p>
-				<a href="#usage" id="usage" style="color: inherit; text-decoration: none;">
-					<h2>Usage</h2>
-				</a>
-				<pre><code class="language-typescript"><span class="hljs-keyword">import</span> {
-  Client,
-  EnvironmentConfiguration
-} <span class="hljs-keyword">from</span> <span class="hljs-string">'@neon-exchange/api-client-typescript'</span>
+<div class="col-content">
+<div class="tsd-page-title">
+<h1>@neon-exchange/api-client-typescript - v7.0.0</h1></div>
+<div class="tsd-panel tsd-typography"><h1 id="api-client-typescript" class="tsd-anchor-link">api-client-typescript<a href="#api-client-typescript" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h1>
+<p>Official TypeScript client for interacting with <a href="https://rails.sandbox.nash.io/dashboard/guides/quickstart">Nash Rails</a> and the <a href="https://nash.io/">Nash Exchange</a>.</p>
+<ul>
+<li><a href="https://github.com/nash-io/api-client-typescript">Github repository</a></li>
+<li><a href="https://nash-io.github.io/api-client-typescript/">Documentation</a></li>
+<li><a href="media/CONTRIBUTING.md">Contributing</a></li>
+</ul>
+<p>To test your integrations, Nash provides a public sandbox environment at <a href="https://rails.sandbox.nash.io">https://rails.sandbox.nash.io</a> (Rails) and <a href="https://app.sandbox.nash.io">https://app.sandbox.nash.io</a> (Exchange).</p>
+<p>NOTE: In sandbox, testnet funds are automatically sent to new accounts. The sandbox environment is reset every couple of weeks.</p>
+<h2 id="installation" class="tsd-anchor-link">Installation<a href="#installation" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p>Published runtime requirement: Node &gt;=14.3. Building this repository uses Node 24 and Yarn 1.22.22; see <a href="media/CONTRIBUTING.md">Contributing</a>.</p>
+<pre><code class="sh"><span class="hl-0">yarn</span><span class="hl-1"> </span><span class="hl-2">add</span><span class="hl-1"> </span><span class="hl-2">@neon-exchange/api-client-typescript</span>
+</code><button type="button">Copy</button></pre>
 
-<span class="hljs-keyword">const</span> nash = <span class="hljs-keyword">new</span> Client(EnvironmentConfiguration.sandbox)
+<h2 id="getting-started" class="tsd-anchor-link">Getting started<a href="#getting-started" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p>To get started you need to create an API key. You can find instructions on how to do so further down in this Readme.
+Remember, API Keys contain sensitive information, if you are using version control be careful not to store the key in the repository.</p>
+<h2 id="api-compatibility" class="tsd-anchor-link">API Compatibility<a href="#api-compatibility" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p>Versions 6 and above include a change to order placement logic. The previous order placement logic will no longer be compatible with the exchange, so it is highly recommended to upgrade to version 6 or higher as previous versions will be deprecated.</p>
+<h2 id="usage" class="tsd-anchor-link">Usage<a href="#usage" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<pre><code class="typescript"><span class="hl-3">import</span><span class="hl-1"> {</span><br/><span class="hl-1">  </span><span class="hl-4">Client</span><span class="hl-1">,</span><br/><span class="hl-1">  </span><span class="hl-4">EnvironmentConfiguration</span><br/><span class="hl-1">} </span><span class="hl-3">from</span><span class="hl-1"> </span><span class="hl-2">&#39;@neon-exchange/api-client-typescript&#39;</span><span class="hl-1">;</span><br/><br/><span class="hl-5">const</span><span class="hl-1"> </span><span class="hl-6">nash</span><span class="hl-1"> = </span><span class="hl-5">new</span><span class="hl-1"> </span><span class="hl-0">Client</span><span class="hl-1">(</span><span class="hl-4">EnvironmentConfiguration</span><span class="hl-1">.</span><span class="hl-4">sandbox</span><span class="hl-1">);</span><br/><br/><span class="hl-5">const</span><span class="hl-1"> </span><span class="hl-0">run</span><span class="hl-1"> = </span><span class="hl-5">async</span><span class="hl-1"> () </span><span class="hl-5">=&gt;</span><span class="hl-1"> {</span><br/><span class="hl-1">  </span><span class="hl-5">const</span><span class="hl-1"> </span><span class="hl-6">markets</span><span class="hl-1"> = </span><span class="hl-3">await</span><span class="hl-1"> </span><span class="hl-4">nash</span><span class="hl-1">.</span><span class="hl-0">listMarkets</span><span class="hl-1">();</span><br/><span class="hl-1">  </span><span class="hl-4">console</span><span class="hl-1">.</span><span class="hl-0">log</span><span class="hl-1">(</span><span class="hl-4">markets</span><span class="hl-1">);</span><br/><span class="hl-1">};</span><br/><br/><span class="hl-0">run</span><span class="hl-1">();</span>
+</code><button type="button">Copy</button></pre>
 
-<span class="hljs-keyword">const</span> run = <span class="hljs-keyword">async</span> () =&gt; {
-  <span class="hljs-keyword">const</span> markets = <span class="hljs-keyword">await</span> nash.listMarkets()
-  <span class="hljs-built_in">console</span>.log(markets)
-}
+<p>Note: You can use either <code>EnvironmentConfiguration.production</code> or <code>EnvironmentConfiguration.sandbox</code>.</p>
+<h2 id="authentication" class="tsd-anchor-link">Authentication<a href="#authentication" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p>Most Nash API requests require the client to be authenticated. This is needed to sign the payloads being sent over the wire.</p>
+<pre><code class="typescript"><span class="hl-3">import</span><span class="hl-1"> {</span><br/><span class="hl-1">  </span><span class="hl-4">Client</span><span class="hl-1">,</span><br/><span class="hl-1">  </span><span class="hl-4">EnvironmentConfiguration</span><span class="hl-1">,</span><br/><span class="hl-1">  </span><span class="hl-4">CryptoCurrency</span><br/><span class="hl-1">} </span><span class="hl-3">from</span><span class="hl-1"> </span><span class="hl-2">&#39;@neon-exchange/api-client-typescript&#39;</span><span class="hl-1">;</span><br/><br/><span class="hl-5">const</span><span class="hl-1"> </span><span class="hl-6">nash</span><span class="hl-1"> = </span><span class="hl-5">new</span><span class="hl-1"> </span><span class="hl-0">Client</span><span class="hl-1">(</span><span class="hl-4">EnvironmentConfiguration</span><span class="hl-1">.</span><span class="hl-4">sandbox</span><span class="hl-1">);</span><br/><br/><span class="hl-5">const</span><span class="hl-1"> </span><span class="hl-0">run</span><span class="hl-1"> = </span><span class="hl-5">async</span><span class="hl-1"> () </span><span class="hl-5">=&gt;</span><span class="hl-1"> {</span><br/><span class="hl-1">  </span><span class="hl-3">try</span><span class="hl-1"> {</span><br/><span class="hl-1">    </span><span class="hl-3">await</span><span class="hl-1"> </span><span class="hl-4">nash</span><span class="hl-1">.</span><span class="hl-0">login</span><span class="hl-1">(</span><span class="hl-0">require</span><span class="hl-1">(</span><span class="hl-2">&#39;PATH_TO_KEY.json&#39;</span><span class="hl-1">));</span><br/><span class="hl-1">    </span><span class="hl-5">const</span><span class="hl-1"> </span><span class="hl-6">balance</span><span class="hl-1"> = </span><span class="hl-3">await</span><span class="hl-1"> </span><span class="hl-4">nash</span><span class="hl-1">.</span><span class="hl-0">getAccountBalance</span><span class="hl-1">(</span><span class="hl-4">CryptoCurrency</span><span class="hl-1">.</span><span class="hl-6">NEO</span><span class="hl-1">);</span><br/><span class="hl-1">    </span><span class="hl-4">console</span><span class="hl-1">.</span><span class="hl-0">log</span><span class="hl-1">(</span><span class="hl-4">balance</span><span class="hl-1">);</span><br/><span class="hl-1">  } </span><span class="hl-3">catch</span><span class="hl-1"> (</span><span class="hl-4">e</span><span class="hl-1">) {</span><br/><span class="hl-1">    </span><span class="hl-4">console</span><span class="hl-1">.</span><span class="hl-0">error</span><span class="hl-1">(</span><span class="hl-4">e</span><span class="hl-1">);</span><br/><span class="hl-1">  }</span><br/><span class="hl-1">};</span><br/><br/><span class="hl-0">run</span><span class="hl-1">();</span>
+</code><button type="button">Copy</button></pre>
 
-run()</code></pre>
-				<p>Note: You can use either <code>EnvironmentConfiguration.production</code> or <code>EnvironmentConfiguration.sandbox</code>.</p>
-				<a href="#authentication" id="authentication" style="color: inherit; text-decoration: none;">
-					<h2>Authentication</h2>
-				</a>
-				<p>Most Nash API requests require the client to be authenticated. This is needed to sign the payloads being sent over the wire.</p>
-				<pre><code class="language-typescript"><span class="hljs-keyword">import</span> {
-  Client,
-  EnvironmentConfiguration,
-  CryptoCurrency
-} <span class="hljs-keyword">from</span> <span class="hljs-string">'@neon-exchange/api-client-typescript'</span>
+<h2 id="nash-rails-api" class="tsd-anchor-link">Nash Rails API<a href="#nash-rails-api" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p><code>client.rails</code> is a flat, signed REST client for the Nash Rails API (customers, compliance, wallets, quotes/orders, webhooks, API keys, transaction signing). For the internal layout see <a href="media/CONTRIBUTING.md#rails-client-layout">Contributing</a>. The <code>login()</code> shown above is the exchange flow; Rails uses an API-key login, described below.</p>
+<p><code>client.rails</code> talks to the Rails REST service separately from GraphQL and websockets. Configure <code>railsApiUrl</code> with the complete versioned base path for the same deployment; the SDK does not infer it from the GraphQL host:</p>
+<pre><code class="typescript"><span class="hl-3">import</span><span class="hl-1"> {</span><br/><span class="hl-1">  </span><span class="hl-4">Client</span><span class="hl-1">,</span><br/><span class="hl-1">  </span><span class="hl-4">EnvironmentConfiguration</span><span class="hl-1">,</span><br/><span class="hl-1">  </span><span class="hl-4">RailsApiError</span><br/><span class="hl-1">} </span><span class="hl-3">from</span><span class="hl-1"> </span><span class="hl-2">&#39;@neon-exchange/api-client-typescript&#39;</span><span class="hl-1">;</span><br/><br/><span class="hl-5">const</span><span class="hl-1"> </span><span class="hl-6">client</span><span class="hl-1"> = </span><span class="hl-5">new</span><span class="hl-1"> </span><span class="hl-0">Client</span><span class="hl-1">({</span><br/><span class="hl-1">  ...</span><span class="hl-4">EnvironmentConfiguration</span><span class="hl-1">.</span><span class="hl-4">sandbox</span><span class="hl-1">,</span><br/><span class="hl-1">  </span><span class="hl-4">railsApiUrl:</span><span class="hl-1"> </span><span class="hl-2">&#39;https://rails.sandbox.nash.io/api/v1&#39;</span><br/><span class="hl-1">});</span><br/><br/><span class="hl-3">await</span><span class="hl-1"> </span><span class="hl-4">client</span><span class="hl-1">.</span><span class="hl-0">login</span><span class="hl-1">({</span><br/><span class="hl-1">  </span><span class="hl-4">apiKey:</span><span class="hl-1"> </span><span class="hl-4">process</span><span class="hl-1">.</span><span class="hl-4">env</span><span class="hl-1">.</span><span class="hl-6">NASH_API_KEY</span><span class="hl-1">!,</span><br/><span class="hl-1">  </span><span class="hl-4">secret:</span><span class="hl-1"> </span><span class="hl-4">process</span><span class="hl-1">.</span><span class="hl-4">env</span><span class="hl-1">.</span><span class="hl-6">NASH_API_SECRET</span><span class="hl-1">!</span><br/><span class="hl-1">});</span><br/><br/><span class="hl-5">const</span><span class="hl-1"> </span><span class="hl-6">openApi</span><span class="hl-1"> = </span><span class="hl-3">await</span><span class="hl-1"> </span><span class="hl-4">client</span><span class="hl-1">.</span><span class="hl-4">rails</span><span class="hl-1">.</span><span class="hl-0">getOpenApi</span><span class="hl-1">();</span><br/><span class="hl-5">const</span><span class="hl-1"> </span><span class="hl-6">customer</span><span class="hl-1"> = </span><span class="hl-3">await</span><span class="hl-1"> </span><span class="hl-4">client</span><span class="hl-1">.</span><span class="hl-4">rails</span><span class="hl-1">.</span><span class="hl-0">createCustomer</span><span class="hl-1">(</span><br/><span class="hl-1">  { </span><span class="hl-4">email:</span><span class="hl-1"> </span><span class="hl-2">&#39;customer@example.test&#39;</span><span class="hl-1">, </span><span class="hl-4">countryCode:</span><span class="hl-1"> </span><span class="hl-2">&#39;NL&#39;</span><span class="hl-1"> },</span><br/><span class="hl-1">  { </span><span class="hl-4">idempotencyKey:</span><span class="hl-1"> </span><span class="hl-2">&#39;customer-create-1&#39;</span><span class="hl-1"> }</span><br/><span class="hl-1">);</span><br/><span class="hl-3">await</span><span class="hl-1"> </span><span class="hl-4">client</span><span class="hl-1">.</span><span class="hl-4">rails</span><span class="hl-1">.</span><span class="hl-0">getCustomer</span><span class="hl-1">(</span><span class="hl-4">customer</span><span class="hl-1">.</span><span class="hl-4">id</span><span class="hl-1">);</span><br/><br/><span class="hl-3">try</span><span class="hl-1"> {</span><br/><span class="hl-1">  </span><span class="hl-3">await</span><span class="hl-1"> </span><span class="hl-4">client</span><span class="hl-1">.</span><span class="hl-4">rails</span><span class="hl-1">.</span><span class="hl-0">getPartner</span><span class="hl-1">();</span><br/><span class="hl-1">} </span><span class="hl-3">catch</span><span class="hl-1"> (</span><span class="hl-4">error</span><span class="hl-1">) {</span><br/><span class="hl-1">  </span><span class="hl-3">if</span><span class="hl-1"> (</span><span class="hl-4">error</span><span class="hl-1"> </span><span class="hl-5">instanceof</span><span class="hl-1"> </span><span class="hl-7">RailsApiError</span><span class="hl-1">) {</span><br/><span class="hl-1">    </span><span class="hl-4">console</span><span class="hl-1">.</span><span class="hl-0">error</span><span class="hl-1">(</span><br/><span class="hl-1">      </span><span class="hl-4">error</span><span class="hl-1">.</span><span class="hl-4">status</span><span class="hl-1">,</span><br/><span class="hl-1">      </span><span class="hl-4">error</span><span class="hl-1">.</span><span class="hl-4">code</span><span class="hl-1">,</span><br/><span class="hl-1">      </span><span class="hl-4">error</span><span class="hl-1">.</span><span class="hl-4">backendMessage</span><span class="hl-1">,</span><br/><span class="hl-1">      </span><span class="hl-4">error</span><span class="hl-1">.</span><span class="hl-4">details</span><br/><span class="hl-1">    );</span><br/><span class="hl-1">  }</span><br/><span class="hl-1">}</span>
+</code><button type="button">Copy</button></pre>
 
-<span class="hljs-keyword">const</span> nash = <span class="hljs-keyword">new</span> Client(EnvironmentConfiguration.sandbox)
+<p>MPC Rails requests require an API-key login and a registered <code>request_signing_key</code>. <code>Client.createApiKey(...)</code> creates <code>SIGNING</code>/<code>TRADING</code> keys and registers a matching request key; its secret includes that key. Rails-scoped partner credentials are created in the Nash Rails dashboard, which registers the request key for them. Existing exports without <code>request_signing_key</code> are rejected before network traffic. Do not edit a legacy secret to add an arbitrary private key. Keep new secrets private and revoke the old API key separately after migration.</p>
+<p>Rails API keys need the scopes required by each operation. <code>getOpenApi()</code> is public. Partner operations such as <code>getPartner()</code> and <code>listCustomers()</code> use partner authorization; customer-resource methods send that resource's ID in <code>nash-customer-id</code>. A <code>customer_id</code> filter on <code>listOrders()</code> is a filter, not an authorization context.</p>
+<p>Account operations (wallet challenge and registration, bank-account verification, payment methods, quotes and their lifecycle) act for exactly one account. Pass the customer id to act for that customer (<code>nash-customer-id</code>), or <code>null</code> to act as the partner itself (<code>nash-act-as: partner</code>); the header is part of the signed request and cannot be supplied through <code>RailsRequestOptions.headers</code>.</p>
+<p>For document uploads, call <code>submitComplianceDocuments(customerId, requestId, documents)</code> with <code>Buffer</code> data, filenames, and optional MIME types. The SDK buffers the multipart body to sign its exact bytes and SHA-256 digest. State-changing calls accept <code>RailsRequestOptions.idempotencyKey</code>, forwarded as <code>Idempotency-Key</code>; reusing the same key for the same request replays the prior result, while changing request data may be rejected by the backend. Money is sent and returned as quantity objects whose <code>amount</code> is a decimal string (<code>{ amount, currency }</code> for fiat, <code>{ amount, blockchain, assetHash }</code> for crypto), never JavaScript numbers; the SDK rejects bare strings, numbers and numeric amounts before sending, and returns large integers as exact strings. Response and request enums use the server's UPPERCASE values (<code>SANDBOX</code>, <code>COMPLETED</code>, <code>TIER_1</code>, <code>ETH</code>), except webhook subscription requests, which take dotted lowercase event names (<code>quote.created</code>) while responses report <code>QUOTE_CREATED</code>. List methods take <code>cursor</code> and <code>limit</code> (1–20) and return <code>nextCursor</code>; pass it back as <code>cursor</code> until it is <code>null</code>. <code>RailsApiError</code> exposes HTTP <code>status</code>, stable <code>code</code>, optional <code>reason</code>, <code>backendMessage</code>, and sanitized <code>details</code>; its <code>.message</code> does not echo arbitrary backend text.</p>
+<p>Fiat-ramp <code>createQuote</code> and <code>createDryQuote</code> requests require <code>walletAddress</code>: the customer's verified external wallet on the requested blockchain. Creation binds this wallet immutably as the buy destination or sell origin. Send exactly one of <code>fiatAmount</code> (<code>{ amount: '100.00', currency: 'eur' }</code>) and <code>cryptoAmount</code> (<code>{ amount: '0.1', blockchain: 'ETH', assetHash }</code>, with <code>assetHash</code> from <code>getAssetRates()</code>); each <code>amount</code> is a decimal string. Enums are UPPERCASE: <code>type: 'BUY' | 'SELL'</code>, <code>blockchain: 'ETH'</code>. Sell requests optionally select <code>transferMethod: 'DEPOSIT' | 'PERMIT'</code> (default <code>DEPOSIT</code>); buys must omit <code>transferMethod</code>. Confirm a buy with <code>confirmBuy(customerId, quoteId, {})</code>, and a deposit sell with <code>confirmSell(customerId, quoteId, { paymentMethodId })</code>. Neither confirmation accepts <code>walletAddress</code> or the obsolete request field <code>settlementAddress</code>.</p>
+<p>Quote responses expose the bound <code>walletAddress</code>, <code>transferMethod</code>, and nullable <code>permitTransferDigest</code>; the separate response field <code>settlementAddress</code> remains available. For permit sells, sign the created quote's raw <code>permitTransferDigest</code> directly (no <code>personal_sign</code> prefix and no typed-JSON encoding), then supply <code>signatureForPermitTransfer</code> with the payout method on the single sell confirmation. A wallet-ownership challenge signature is not permit-transfer authorization.</p>
+<h3 id="rails-integration-tests" class="tsd-anchor-link">Rails integration tests<a href="#rails-integration-tests" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<p>Primary command — builds the SDK and runs the Rails smoke, fiat-ramp, signed-sell, and flow scripts sequentially, stopping on the first failure (<code>rails-kyc.js</code> is not included; run it separately):</p>
+<pre><code class="sh"><span class="hl-0">yarn</span><span class="hl-1"> </span><span class="hl-2">integration:rails</span>
+</code><button type="button">Copy</button></pre>
 
-<span class="hljs-keyword">const</span> run = <span class="hljs-keyword">async</span> () =&gt; {
-  <span class="hljs-keyword">try</span> {
-    <span class="hljs-keyword">await</span> nash.login(<span class="hljs-built_in">require</span>(<span class="hljs-string">'PATH_TO_KEY.json'</span>))
-    <span class="hljs-keyword">const</span> balance = <span class="hljs-keyword">await</span> nash.getAccountBalance(CryptoCurrency.NEO)
-    <span class="hljs-built_in">console</span>.log(balance)
-  } <span class="hljs-keyword">catch</span> (e) {
-    <span class="hljs-built_in">console</span>.error(e)
-  }
-}
+<p>To run a single script instead:</p>
+<pre><code class="sh"><span class="hl-0">yarn</span><span class="hl-1"> </span><span class="hl-2">build</span><br/><span class="hl-0">node</span><span class="hl-1"> </span><span class="hl-5">--env-file=.env</span><span class="hl-1"> </span><span class="hl-2">integration-tests/rails/rails-api-smoke.js</span><br/><span class="hl-0">node</span><span class="hl-1"> </span><span class="hl-5">--env-file=.env</span><span class="hl-1"> </span><span class="hl-2">integration-tests/rails/rails-kyc.js</span><br/><span class="hl-0">node</span><span class="hl-1"> </span><span class="hl-5">--env-file=.env</span><span class="hl-1"> </span><span class="hl-2">integration-tests/rails/rails-fiat-ramp.js</span><br/><span class="hl-0">node</span><span class="hl-1"> </span><span class="hl-5">--env-file=.env</span><span class="hl-1"> </span><span class="hl-2">integration-tests/rails/rails-fiat-ramp-for-partner.js</span><br/><span class="hl-0">node</span><span class="hl-1"> </span><span class="hl-5">--env-file=.env</span><span class="hl-1"> </span><span class="hl-2">integration-tests/rails/rails-sell-nash-wallet-for-partner.js</span>
+</code><button type="button">Copy</button></pre>
 
-run()</code></pre>
-				<a href="#nodejs-usage" id="nodejs-usage" style="color: inherit; text-decoration: none;">
-					<h2>Nodejs usage</h2>
-				</a>
-				<p>Using the client in node can be done like below. See also the <a href="https://github.com/nash-io/api-client-typescript/tree/master/examples/nodejs">nodejs example</a>.</p>
-				<pre><code class="language-javascript"><span class="hljs-keyword">const</span> Nash = <span class="hljs-built_in">require</span>(<span class="hljs-string">'@neon-exchange/api-client-typescript'</span>)
+<p>The env-file flag requires Node 20.6+; on older Node versions export the variables and drop the flag. This live suite never runs as part of <code>yarn test</code>.</p>
+<p><code>.env</code> needs exactly two keys:</p>
+<pre><code class="sh"><span class="hl-4">NASH_API_KEY</span><span class="hl-1">=&lt;</span><span class="hl-2">partner</span><span class="hl-1"> </span><span class="hl-0">API</span><span class="hl-1"> </span><span class="hl-2">key</span><span class="hl-1"> </span><span class="hl-2">credential</span><span class="hl-1"> </span><span class="hl-2">i</span><span class="hl-1">d&gt;</span><br/><span class="hl-4">NASH_API_SECRET</span><span class="hl-1">=&lt;</span><span class="hl-2">complete</span><span class="hl-1"> </span><span class="hl-0">base64</span><span class="hl-1"> </span><span class="hl-2">key</span><span class="hl-1"> </span><span class="hl-2">export,</span><span class="hl-1"> </span><span class="hl-2">including</span><span class="hl-1"> </span><span class="hl-2">the</span><span class="hl-1"> </span><span class="hl-2">registered</span><span class="hl-1"> </span><span class="hl-2">request_signing_ke</span><span class="hl-1">y&gt;</span>
+</code><button type="button">Copy</button></pre>
 
-<span class="hljs-keyword">const</span> client = <span class="hljs-keyword">new</span> Nash.Client(Nash.EnvironmentConfiguration.production)
+<p>All scripts share <code>integration-tests/rails/support/client-args.js</code>: defaults <code>NASH_ENV=sandbox</code>, <code>NASH_HOST=app.arm-dev1.nash.io</code>, <code>NASH_RAILS_API_URL=https://rails.sandbox.nash.io/api/v1</code>, HTTP rather than websockets; unknown environments are rejected, and loopback HTTP Rails URLs do not change GraphQL's protocol. <code>NASH_RAILS_ONLY</code> defaults to <code>1</code> — scripts skip GraphQL initialization and authenticate with the request-signing key only; set <code>NASH_RAILS_ONLY=0</code> to run <code>client.login()</code>. Keep secrets server-side; they are never sent as headers or logged.</p>
+<p>Scripts wait for a fresh Unix timestamp second before their initial partner read, including across sequential script boundaries; identical requests signed within one second are rejected as <code>replay_detected</code> even when the operation is idempotent. Run scripts sequentially when sharing an API key. Records created in sandbox remain after each run; there is no customer deletion route. Sandbox E2E endpoints: setup <code>NASH_E2E_SETUP_URL</code> (default <code>https://app.arm-dev1.nash.io/api/e2e/account_setup</code>) and compliance approval <code>NASH_E2E_ADMIN_URL</code> (default <code>https://admin.arm-dev1.nash.io/_admin/api/e2e/run_flow</code>). Only these endpoints simulate funding — never send real bank or crypto funds.</p>
+<table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Scopes</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>rails-api-smoke.js</code></td>
+<td><code>customers</code></td>
+<td>Public OpenAPI plus signed <code>GET /partner</code> and <code>GET /customers</code> (optionally one customer read via <code>NASH_TEST_CUSTOMER_ID</code>).</td>
+</tr>
+<tr>
+<td><code>rails-flows.js</code></td>
+<td><code>api_keys</code>, <code>customers</code>, <code>wallets_and_bank_accounts</code>, <code>fiat_ramp</code>, <code>webhooks</code></td>
+<td>Read-only signed GETs across the surface, including <code>/asset-rates</code> and <code>/payment-methods</code>.</td>
+</tr>
+<tr>
+<td><code>rails-kyc.js</code></td>
+<td><code>customers</code></td>
+<td>Onboards a fresh <code>sdk-kyc-*-e2e@nash.io</code> customer to <code>TIER_1</code> (personal information, source of funds, wizard resume, scan simulation), accepts pending terms, uploads the synthetic <code>fixtures/proof-of-address.pdf</code>, and has it approved via the admin endpoint until <code>requirements</code> and <code>pendingReviews</code> are empty.</td>
+</tr>
+<tr>
+<td><code>rails-fiat-ramp.js</code></td>
+<td><code>customers</code>, <code>wallets_and_bank_accounts</code>, <code>fiat_ramp</code></td>
+<td>Onboards a customer, verifies an ephemeral ETH wallet (EIP-712 challenge) and an IBAN (<code>NASH_NFR_IBAN</code>, default <code>DE29100100100987654321</code>), then completes a buy (<code>NASH_NFR_BUY_FIAT_AMOUNT</code>, default <code>100.00</code> EUR) and a deposit sell (<code>NASH_NFR_SELL_CRYPTO_AMOUNT</code>, default <code>0.1</code> ETH); the sell <code>assetHash</code> comes from <code>getAssetRates()</code>.</td>
+</tr>
+<tr>
+<td><code>rails-fiat-ramp-for-partner.js</code></td>
+<td>same</td>
+<td>The same buy and sell acting as the partner (<code>nash-act-as: partner</code>), with the partner's Nash wallet and a verified external wallet; reconciles via <code>GET /orders?partner_orders_only=true</code>.</td>
+</tr>
+<tr>
+<td><code>rails-sell-nash-wallet-for-partner.js</code></td>
+<td><code>wallets_and_bank_accounts</code>, <code>fiat_ramp</code>, <code>blockchain_transactions</code></td>
+<td>Sells <code>NASH_NFR_SELL_BTC_AMOUNT</code> / <code>NASH_NFR_SELL_ETH_AMOUNT</code> (defaults <code>0.01</code> BTC, <code>0.1</code> ETH) from the partner's funded Nash wallets: quote, confirm, fill DH pool, read medium fees, MPC-sign, prepare/iterate to a transaction hash, then wait for <code>COMPLETED</code>. Always Rails-only auth. <strong>Sends real sandbox crypto and consumes network fees on every run.</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The scripts follow the <a href="https://rails.sandbox.nash.io/dashboard/guides/customers">customer onboarding</a>, <a href="https://rails.sandbox.nash.io/dashboard/guides/required-kyc-data">required KYC data</a>, <a href="https://rails.sandbox.nash.io/dashboard/guides/fiat-ramp">fiat-ramp</a>, <a href="https://rails.sandbox.nash.io/dashboard/guides/wallets">external-wallet</a>, <a href="https://rails.sandbox.nash.io/dashboard/guides/bank-accounts">bank-account</a> and <a href="https://rails.sandbox.nash.io/dashboard/guides/sign-send-transactions">Sign &amp; Send Transactions</a> guides. The fiat-ramp scripts poll quotes and order history until <code>COMPLETED</code> (accepting rate reconfirmation; signed sells wait up to 15 minutes) and simulate payment only through the sandbox setup endpoint.</p>
+<p>Failed <code>fillDhPool</code>/<code>prepareTransaction</code>/<code>iterateTransaction</code> calls print full JSON request bodies including signed transaction data, so treat that output as sensitive. <code>client.rails.signPayload({ kind, payload })</code> builds the prepare/iterate bodies and lazily fills DH pools; on macOS ARM64 the SDK selects protocol 4.12.2's bundled WASM (<code>src/client/mpcRuntime.ts</code>), checkable offline with <code>node integration-tests/rails/support/mpc-runtime.js</code> after building. All six scripts pass against the sandbox as of 2026-11-06.</p>
+<h2 id="nodejs-usage" class="tsd-anchor-link">Nodejs usage<a href="#nodejs-usage" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p>Using the client in node can be done like below. See also the <a href="https://github.com/nash-io/api-client-typescript/tree/master/examples/nodejs">nodejs example</a>.</p>
+<pre><code class="javascript"><span class="hl-5">const</span><span class="hl-1"> </span><span class="hl-6">Nash</span><span class="hl-1"> = </span><span class="hl-0">require</span><span class="hl-1">(</span><span class="hl-2">&#39;@neon-exchange/api-client-typescript&#39;</span><span class="hl-1">);</span><br/><br/><span class="hl-5">const</span><span class="hl-1"> </span><span class="hl-6">client</span><span class="hl-1"> = </span><span class="hl-5">new</span><span class="hl-1"> </span><span class="hl-4">Nash</span><span class="hl-1">.</span><span class="hl-0">Client</span><span class="hl-1">(</span><span class="hl-4">Nash</span><span class="hl-1">.</span><span class="hl-4">EnvironmentConfiguration</span><span class="hl-1">.</span><span class="hl-4">production</span><span class="hl-1">);</span><br/><br/><span class="hl-5">const</span><span class="hl-1"> </span><span class="hl-6">apiKeys</span><span class="hl-1"> = {</span><br/><span class="hl-1">  </span><span class="hl-4">secret:</span><span class="hl-1"> </span><span class="hl-2">&#39;your secret&#39;</span><span class="hl-1">,</span><br/><span class="hl-1">  </span><span class="hl-4">apiKey:</span><span class="hl-1"> </span><span class="hl-2">&#39;your key&#39;</span><br/><span class="hl-1">};</span><br/><br/><span class="hl-5">const</span><span class="hl-1"> </span><span class="hl-0">run</span><span class="hl-1"> = </span><span class="hl-5">async</span><span class="hl-1"> () </span><span class="hl-5">=&gt;</span><span class="hl-1"> {</span><br/><span class="hl-1">  </span><span class="hl-3">try</span><span class="hl-1"> {</span><br/><span class="hl-1">    </span><span class="hl-3">await</span><span class="hl-1"> </span><span class="hl-4">client</span><span class="hl-1">.</span><span class="hl-0">login</span><span class="hl-1">(</span><span class="hl-4">apiKeys</span><span class="hl-1">);</span><br/><span class="hl-1">  } </span><span class="hl-3">catch</span><span class="hl-1"> (</span><span class="hl-4">e</span><span class="hl-1">) {</span><br/><span class="hl-1">    </span><span class="hl-4">console</span><span class="hl-1">.</span><span class="hl-0">log</span><span class="hl-1">(</span><span class="hl-4">e</span><span class="hl-1">);</span><br/><span class="hl-1">  }</span><br/><span class="hl-1">};</span><br/><br/><span class="hl-0">run</span><span class="hl-1">();</span>
+</code><button type="button">Copy</button></pre>
 
-<span class="hljs-keyword">const</span> apiKeys = {
-  <span class="hljs-attr">secret</span>: <span class="hljs-string">'your secret'</span>,
-  <span class="hljs-attr">apiKey</span>: <span class="hljs-string">'your key'</span>
-}
+<h2 id="websockets" class="tsd-anchor-link">Websockets<a href="#websockets" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p>You can use websockets subscriptions like this:</p>
+<pre><code class="javascript"><br/><span class="hl-3">import</span><span class="hl-1"> { </span><span class="hl-4">Client</span><span class="hl-1">, </span><span class="hl-4">EnvironmentConfiguration</span><span class="hl-1"> } </span><span class="hl-3">from</span><span class="hl-1"> </span><span class="hl-2">&#39;@neon-exchange/api-client-typescript&#39;</span><br/><br/><span class="hl-5">const</span><span class="hl-1"> </span><span class="hl-6">nash</span><span class="hl-1"> = </span><span class="hl-5">new</span><span class="hl-1"> </span><span class="hl-0">Client</span><span class="hl-1">(</span><span class="hl-4">EnvironmentConfiguration</span><span class="hl-1">.</span><span class="hl-4">sandbox</span><span class="hl-1">)</span><br/><span class="hl-3">await</span><span class="hl-1"> </span><span class="hl-4">nash</span><span class="hl-1">.</span><span class="hl-0">login</span><span class="hl-1">(...)</span><br/><br/><span class="hl-8">// Getting the orderbook for the neo_eth marked</span><br/><span class="hl-4">nash</span><span class="hl-1">.</span><span class="hl-4">subscriptions</span><span class="hl-1">.</span><span class="hl-0">onUpdatedOrderbook</span><span class="hl-1">(</span><br/><span class="hl-1">  { </span><span class="hl-4">marketName:</span><span class="hl-1"> </span><span class="hl-2">&#39;neo_eth&#39;</span><span class="hl-1"> },</span><br/><span class="hl-1">  {</span><br/><span class="hl-1">    </span><span class="hl-0">onResult</span><span class="hl-4">:</span><span class="hl-1"> ({</span><br/><span class="hl-1">      </span><span class="hl-4">data:</span><span class="hl-1"> {</span><br/><span class="hl-1">        </span><span class="hl-4">updatedOrderBook:</span><span class="hl-1"> { </span><span class="hl-4">bids</span><span class="hl-1">, </span><span class="hl-4">asks</span><span class="hl-1"> }</span><br/><span class="hl-1">      }</span><br/><span class="hl-1">    }) </span><span class="hl-5">=&gt;</span><span class="hl-1"> {</span><br/><span class="hl-1">      </span><span class="hl-4">console</span><span class="hl-1">.</span><span class="hl-0">log</span><span class="hl-1">(</span><span class="hl-2">`updated bids </span><span class="hl-5">${</span><span class="hl-4">bids</span><span class="hl-9">.</span><span class="hl-4">length</span><span class="hl-5">}</span><span class="hl-2">`</span><span class="hl-1">)</span><br/><span class="hl-1">      </span><span class="hl-4">console</span><span class="hl-1">.</span><span class="hl-0">log</span><span class="hl-1">(</span><span class="hl-2">`updated asks </span><span class="hl-5">${</span><span class="hl-4">asks</span><span class="hl-9">.</span><span class="hl-4">length</span><span class="hl-5">}</span><span class="hl-2">`</span><span class="hl-1">)</span><br/><span class="hl-1">    }</span><br/><span class="hl-1">  }</span><br/><span class="hl-1">)</span><br/><br/><span class="hl-8">// Getting the user orderobok for all markets</span><br/><span class="hl-4">nash</span><span class="hl-1">.</span><span class="hl-4">subscriptions</span><span class="hl-1">.</span><span class="hl-0">onUpdatedAccountOrders</span><span class="hl-1">(</span><br/><span class="hl-1">  {},</span><br/><span class="hl-1">  {</span><br/><span class="hl-1">    </span><span class="hl-0">onResult</span><span class="hl-4">:</span><span class="hl-1"> ({</span><br/><span class="hl-1">      </span><span class="hl-4">data:</span><span class="hl-1"> {</span><br/><span class="hl-1">        </span><span class="hl-4">updatedAccountOrders</span><br/><span class="hl-1">      }</span><br/><span class="hl-1">    }) </span><span class="hl-5">=&gt;</span><span class="hl-1"> {</span><br/><span class="hl-1">      </span><span class="hl-4">console</span><span class="hl-1">.</span><span class="hl-0">log</span><span class="hl-1">(</span><span class="hl-2">`Updated orders: {updatedAccountOrders.length}`</span><span class="hl-1">)</span><br/><span class="hl-1">    }</span><br/><span class="hl-1">  }</span><br/><span class="hl-1">)</span><br/>
+</code><button type="button">Copy</button></pre>
 
-<span class="hljs-keyword">const</span> run = <span class="hljs-keyword">async</span> () =&gt; {
-  <span class="hljs-keyword">try</span> {
-    <span class="hljs-keyword">await</span> client.login(apiKeys)
-  } <span class="hljs-keyword">catch</span> (e) {
-    <span class="hljs-built_in">console</span>.log(e)
-  }
-}
+<h2 id="using-affiliate-codes" class="tsd-anchor-link">Using affiliate codes<a href="#using-affiliate-codes" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p>To configure the client to use an affiliate code, you just have to supply it as a client option.</p>
+<pre><code class="javascript"><span class="hl-3">import</span><span class="hl-1"> { </span><span class="hl-4">Client</span><span class="hl-1"> } </span><span class="hl-3">from</span><span class="hl-1"> </span><span class="hl-2">&#39;@neon-exchange/api-client-typescript&#39;</span><br/><br/><span class="hl-5">const</span><span class="hl-1"> </span><span class="hl-6">client</span><span class="hl-1"> = </span><span class="hl-5">new</span><span class="hl-1"> </span><span class="hl-0">Client</span><span class="hl-1">(</span><br/><span class="hl-1">  ...,</span><br/><span class="hl-1">  {</span><br/><span class="hl-1">    </span><span class="hl-4">affiliateCode:</span><span class="hl-1"> </span><span class="hl-2">&#39;YOUR_CODE&#39;</span><span class="hl-1">,</span><br/><span class="hl-1">    </span><span class="hl-4">affiliateLabel:</span><span class="hl-1"> </span><span class="hl-2">&#39;arbitragebot&#39;</span><span class="hl-1"> </span><span class="hl-8">// Optional label</span><br/><span class="hl-1">  }</span><br/><span class="hl-1">)</span>
+</code><button type="button">Copy</button></pre>
 
-run()</code></pre>
-				<a href="#websockets" id="websockets" style="color: inherit; text-decoration: none;">
-					<h2>Websockets</h2>
-				</a>
-				<p>You can use websockets subscriptions like this:</p>
-				<pre><code class="language-javascript">
-<span class="hljs-keyword">import</span> { Client, EnvironmentConfiguration } <span class="hljs-keyword">from</span> <span class="hljs-string">'@neon-exchange/api-client-typescript'</span>
+<p>You may supply an optional affiliate label, which will be shown on the affiliate page. Label may only contain alpha numeric characters.</p>
+<hr>
+<h2 id="setting-up-api-keys" class="tsd-anchor-link">Setting up API keys<a href="#setting-up-api-keys" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p>Setting up an API key is very easy. Start by navigating to your profile page, from the profile page, click on the API Keys tab, and click on the 'Generate new key' to open a create API Key wizard.
+After going through the wizard. Remember to save your API key, and store it somewhere accessible to your project.</p>
+<p><a href="https://youtu.be/5DQ0PCbCwkI">This video</a> shows how to set up a new API Key.</p>
+<h2 id="api-key-policies-transferring-funds-to-external-wallets" class="tsd-anchor-link">API key policies &amp; transferring funds to external wallets<a href="#api-key-policies-transferring-funds-to-external-wallets" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p>Using API keys allows users to apply policies to operations performed by the SDK. One such operation is to transfer funds to external accounts. This is done by using the transferToExternal method on the Client.
+Before being allowed to send funds, addresses have to be explicitly whitelisted. Otherwise the all calls to the method will result in a permission violation.</p>
+<p>Whitelisted addresses can be set up both before and after creating the API key. <a href="https://youtu.be/5hAa3FqknFA">This video</a> shows how to whitelist two addresses for an API key.</p>
+<h2 id="state-signing" class="tsd-anchor-link">State signing<a href="#state-signing" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p>In order to assure your blockchain balances remain in sync with your trading balances, the client must 'sign' their state every so often before placing more orders. By default, the client will take care of this in the background for you and you will not need to worry about this.</p>
+<p>In special cases where a user has more than one client process running at once which is placing a high volume of orders, it is advisable to take a more custom approach. To turn of auto state syncing, initialize the client like so:</p>
+<pre><code><span class="hl-5">const</span><span class="hl-1"> </span><span class="hl-6">nash</span><span class="hl-1"> = </span><span class="hl-5">new</span><span class="hl-1"> </span><span class="hl-0">Client</span><span class="hl-1">(</span><span class="hl-4">EnvironmentConfiguration</span><span class="hl-1">.</span><span class="hl-4">sandbox</span><span class="hl-1">, {</span><span class="hl-4">autoSignState:</span><span class="hl-1"> </span><span class="hl-5">false</span><span class="hl-1">})</span>
+</code><button>Copy</button></pre>
 
-<span class="hljs-keyword">const</span> nash = <span class="hljs-keyword">new</span> Client(EnvironmentConfiguration.sandbox)
-<span class="hljs-keyword">await</span> nash.login(...)
+<p>You will then be responsible for signing states when necessary. The current restriction is that states must be signed every 100 open orders, so the client should keep track and make sure to sign state before this limit is reached, otherwise placing an order will raise an error.</p>
+<p>This is done using the following call:</p>
+<pre><code><span class="hl-5">const</span><span class="hl-1"> </span><span class="hl-6">states</span><span class="hl-1"> = </span><span class="hl-3">await</span><span class="hl-1"> </span><span class="hl-4">client</span><span class="hl-1">.</span><span class="hl-0">getSignAndSyncStates</span><span class="hl-1">()</span>
+</code><button>Copy</button></pre>
 
-<span class="hljs-comment">// Getting the orderbook for the neo_eth marked</span>
-nash.subscriptions.onUpdatedOrderbook(
-  { <span class="hljs-attr">marketName</span>: <span class="hljs-string">'neo_eth'</span> },
-  {
-    <span class="hljs-attr">onResult</span>: ({
-      <span class="hljs-attr">data</span>: {
-        <span class="hljs-attr">updatedOrderBook</span>: { bids, asks }
-      }
-    }) =&gt; {
-      <span class="hljs-built_in">console</span>.log(<span class="hljs-string">`updated bids <span class="hljs-subst">${bids.length}</span>`</span>)
-      <span class="hljs-built_in">console</span>.log(<span class="hljs-string">`updated asks <span class="hljs-subst">${asks.length}</span>`</span>)
-    }
-  }
-)
-
-<span class="hljs-comment">// Getting the user orderobok for all markets</span>
-nash.subscriptions.onUpdatedAccountOrders(
-  {},
-  {
-    <span class="hljs-attr">onResult</span>: ({
-      <span class="hljs-attr">data</span>: {
-        updatedAccountOrders
-      }
-    }) =&gt; {
-      <span class="hljs-built_in">console</span>.log(<span class="hljs-string">`Updated orders: {updatedAccountOrders.length}`</span>)
-    }
-  }
-)
-</code></pre>
-				<a href="#using-affiliate-codes" id="using-affiliate-codes" style="color: inherit; text-decoration: none;">
-					<h2>Using affiliate codes</h2>
-				</a>
-				<p>To configure the client to use an affiliate code, you just have to supply it as a client option.</p>
-				<pre><code class="language-javascript"><span class="hljs-keyword">import</span> { Client } <span class="hljs-keyword">from</span> <span class="hljs-string">'@neon-exchange/api-client-typescript'</span>
-
-<span class="hljs-keyword">const</span> client = <span class="hljs-keyword">new</span> Client(
-  ...,
-  {
-    <span class="hljs-attr">affiliateCode</span>: <span class="hljs-string">'YOUR_CODE'</span>,
-    <span class="hljs-attr">affiliateLabel</span>: <span class="hljs-string">'arbitragebot'</span> <span class="hljs-comment">// Optional label</span>
-  }
-)</code></pre>
-				<p>You may supply an optional affiliate label, which will be shown on the affiliate page. Label may only contain alpha numeric characters.</p>
-				<hr>
-				<a href="#setting-up-api-keys" id="setting-up-api-keys" style="color: inherit; text-decoration: none;">
-					<h2>Setting up API keys</h2>
-				</a>
-				<p>Setting up an API key is very easy. Start by navigating to your profile page, from the profile page, click on the API Keys tab, and click on the &#39;Generate new key&#39; to open a create API Key wizard.
-				After going through the wizard. Remember to save your API key, and store it somewhere accessible to your project.</p>
-				<p><a href="https://youtu.be/5DQ0PCbCwkI">This video</a> shows how to set up a new API Key.</p>
-				<a href="#api-key-policies-amp-transferring-funds-to-external-wallets" id="api-key-policies-amp-transferring-funds-to-external-wallets" style="color: inherit; text-decoration: none;">
-					<h2>API key policies &amp; transferring funds to external wallets</h2>
-				</a>
-				<p>Using API keys allows users to apply policies to operations performed by the SDK. One such operation is to transfer funds to external accounts. This is done by using the transferToExternal method on the Client.
-				Before being allowed to send funds, addresses have to be explicitly whitelisted. Otherwise the all calls to the method will result in a permission violation.</p>
-				<p>Whitelisted addresses can be set up both before and after creating the API key. <a href="https://youtu.be/5hAa3FqknFA">This video</a> shows how to whitelist two addresses for an API key.</p>
-				<a href="#state-signing" id="state-signing" style="color: inherit; text-decoration: none;">
-					<h2>State signing</h2>
-				</a>
-				<p>In order to assure your blockchain balances remain in sync with your trading balances, the client must &#39;sign&#39; their state every so often before placing more orders. By default, the client will take care of this in the background for you and you will not need to worry about this.</p>
-				<p>In special cases where a user has more than one client process running at once which is placing a high volume of orders, it is advisable to take a more custom approach. To turn of auto state syncing, initialize the client like so:</p>
-				<pre><code>const nash = <span class="hljs-keyword">new</span> <span class="hljs-constructor">Client(EnvironmentConfiguration.<span class="hljs-params">sandbox</span>, {<span class="hljs-params">autoSignState</span>: <span class="hljs-params">false</span>})</span></code></pre><p>You will then be responsible for signing states when necessary. The current restriction is that states must be signed every 100 open orders, so the client should keep track and make sure to sign state before this limit is reached, otherwise placing an order will raise an error.</p>
-				<p>This is done using the following call:</p>
-				<pre><code><span class="hljs-keyword">const</span> states = <span class="hljs-keyword">await</span> client.getSignAndSyncStates()</code></pre><p>If you are running a high volume of orders from different clients on the same account and having difficulty managing this process, please reach out to support and we will be glad to help with an optimal solution.</p>
-			</div>
-		</div>
-		<div class="col-4 col-menu menu-sticky-wrap menu-highlight">
-			<nav class="tsd-navigation primary">
-				<ul>
-					<li class="globals  ">
-						<a href="globals.html"><em>Globals</em></a>
-					</li>
-				</ul>
-			</nav>
-			<nav class="tsd-navigation secondary menu-sticky">
-				<ul class="before-current">
-					<li class=" tsd-kind-class">
-						<a href="classes/client.html" class="tsd-kind-icon">Client</a>
-					</li>
-					<li class=" tsd-kind-interface">
-						<a href="interfaces/clientoptions.html" class="tsd-kind-icon">Client<wbr>Options</a>
-					</li>
-					<li class=" tsd-kind-interface">
-						<a href="interfaces/environmentconfig.html" class="tsd-kind-icon">Environment<wbr>Config</a>
-					</li>
-					<li class=" tsd-kind-variable">
-						<a href="globals.html#max_orders_reached" class="tsd-kind-icon">MAX_<wbr>ORDERS_<wbr>REACHED</a>
-					</li>
-					<li class=" tsd-kind-variable">
-						<a href="globals.html#max_sign_state_recursion" class="tsd-kind-icon">MAX_<wbr>SIGN_<wbr>STATE_<wbr>RECURSION</a>
-					</li>
-					<li class=" tsd-kind-variable">
-						<a href="globals.html#missing_nonces" class="tsd-kind-icon">MISSING_<wbr>NONCES</a>
-					</li>
-					<li class=" tsd-kind-variable">
-						<a href="globals.html#orders_remaining_to_autosync_at" class="tsd-kind-icon">ORDERS_<wbr>REMAINING_<wbr>TO_<wbr>AUTOSYNC_<wbr>AT</a>
-					</li>
-					<li class=" tsd-kind-variable">
-						<a href="globals.html#tradable_chains" class="tsd-kind-icon">TRADABLE_<wbr>CHAINS</a>
-					</li>
-					<li class=" tsd-kind-variable">
-						<a href="globals.html#unlimited_approval" class="tsd-kind-icon">UNLIMITED_<wbr>APPROVAL</a>
-					</li>
-					<li class=" tsd-kind-variable">
-						<a href="globals.html#websocket" class="tsd-kind-icon">Web<wbr>Socket</a>
-					</li>
-					<li class=" tsd-kind-object-literal">
-						<a href="globals.html#big_number_format" class="tsd-kind-icon">BIG_<wbr>NUMBER_<wbr>FORMAT</a>
-					</li>
-					<li class=" tsd-kind-object-literal">
-						<a href="globals.html#blockchain_to_bip44" class="tsd-kind-icon">BLOCKCHAIN_<wbr>TO_<wbr>BIP44</a>
-					</li>
-					<li class=" tsd-kind-object-literal">
-						<a href="globals.html#environmentconfiguration" class="tsd-kind-icon">Environment<wbr>Configuration</a>
-					</li>
-					<li class=" tsd-kind-object-literal">
-						<a href="globals.html#tradable_assets" class="tsd-kind-icon">TRADABLE_<wbr>ASSETS</a>
-					</li>
-				</ul>
-			</nav>
-		</div>
-	</div>
-</div>
-<footer class="with-border-bottom">
-	<div class="container">
-		<h2>Legend</h2>
-		<div class="tsd-legend-group">
-			<ul class="tsd-legend">
-				<li class="tsd-kind-constructor tsd-parent-kind-class"><span class="tsd-kind-icon">Constructor</span></li>
-				<li class="tsd-kind-property tsd-parent-kind-class"><span class="tsd-kind-icon">Property</span></li>
-				<li class="tsd-kind-method tsd-parent-kind-class"><span class="tsd-kind-icon">Method</span></li>
-			</ul>
-			<ul class="tsd-legend">
-				<li class="tsd-kind-property tsd-parent-kind-interface"><span class="tsd-kind-icon">Property</span></li>
-			</ul>
-		</div>
-	</div>
-</footer>
-<div class="container tsd-generator">
-	<p>Generated using <a href="https://typedoc.org/" target="_blank">TypeDoc</a></p>
-</div>
-<div class="overlay"></div>
-<script src="assets/js/main.js"></script>
-<script>if (location.protocol == 'file:') document.write('<script src="assets/js/search.js"><' + '/script>');</script>
-</body>
-</html>
+<p>If you are running a high volume of orders from different clients on the same account and having difficulty managing this process, please reach out to support and we will be glad to help with an optimal solution.</p>
+</div></div>
+<div class="col-sidebar">
+<div class="page-menu">
+<div class="tsd-navigation settings">
+<details class="tsd-accordion"><summary class="tsd-accordion-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-chevronDown"></use></svg>
+<h3>Settings</h3></summary>
+<div class="tsd-accordion-details">
+<div class="tsd-filter-visibility"><span class="settings-label">Member Visibility</span>
+<ul id="tsd-filter-options">
+<li class="tsd-filter-item"><label class="tsd-filter-input"><input type="checkbox" id="tsd-filter-inherited" name="inherited" checked/><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect class="tsd-checkbox-background" width="30" height="30" x="1" y="1" rx="6" fill="none"></rect><path class="tsd-checkbox-checkmark" d="M8.35422 16.8214L13.2143 21.75L24.6458 10.25" stroke="none" stroke-width="3.5" stroke-linejoin="round" fill="none"></path></svg><span>Inherited</span></label></li></ul></div>
+<div class="tsd-theme-toggle"><label class="settings-label" for="tsd-theme">Theme</label><select id="tsd-theme"><option value="os">OS</option><option value="light">Light</option><option value="dark">Dark</option></select></div></div></details></div>
+<details open class="tsd-accordion tsd-page-navigation"><summary class="tsd-accordion-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-chevronDown"></use></svg>
+<h3>On This Page</h3></summary>
+<div class="tsd-accordion-details"><a href="#api-client-typescript"><span>api-<wbr/>client-<wbr/>typescript</span></a>
+<ul>
+<li><a href="#installation"><span>Installation</span></a></li>
+<li><a href="#getting-started"><span>Getting started</span></a></li>
+<li><a href="#api-compatibility"><span>API <wbr/>Compatibility</span></a></li>
+<li><a href="#usage"><span>Usage</span></a></li>
+<li><a href="#authentication"><span>Authentication</span></a></li>
+<li><a href="#nash-rails-api"><span>Nash <wbr/>Rails <wbr/>API</span></a></li>
+<li>
+<ul>
+<li><a href="#rails-integration-tests"><span>Rails integration tests</span></a></li></ul></li>
+<li><a href="#nodejs-usage"><span>Nodejs usage</span></a></li>
+<li><a href="#websockets"><span>Websockets</span></a></li>
+<li><a href="#using-affiliate-codes"><span>Using affiliate codes</span></a></li>
+<li><a href="#setting-up-api-keys"><span>Setting up <wbr/>API keys</span></a></li>
+<li><a href="#api-key-policies-transferring-funds-to-external-wallets"><span>API key policies &amp; transferring funds to external wallets</span></a></li>
+<li><a href="#state-signing"><span>State signing</span></a></li></ul></div></details></div>
+<div class="site-menu">
+<nav class="tsd-navigation"><a href="modules.html">@neon-exchange/api-client-typescript - v7.0.0</a>
+<ul class="tsd-small-nested-navigation" id="tsd-nav-container">
+<li>Loading...</li></ul></nav></div></div></div><footer>
+<p class="tsd-generator">Generated using <a href="https://typedoc.org/" target="_blank">TypeDoc</a></p></footer>
+<div class="overlay"></div></body></html>

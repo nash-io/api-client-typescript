@@ -1,0 +1,749 @@
+<!DOCTYPE html><html class="default" lang="en" data-base="../"><head><meta charset="utf-8"/><meta http-equiv="x-ua-compatible" content="IE=edge"/><title>RailsClient | @neon-exchange/api-client-typescript - v7.0.0</title><meta name="description" content="Documentation for @neon-exchange/api-client-typescript"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="../assets/style.css"/><link rel="stylesheet" href="../assets/highlight.css"/><script defer src="../assets/main.js"></script><script async src="../assets/icons.js" id="tsd-icons-script"></script><script async src="../assets/search.js" id="tsd-search-script"></script><script async src="../assets/navigation.js" id="tsd-nav-script"></script><script async src="../assets/hierarchy.js" id="tsd-hierarchy-script"></script></head><body><script>document.documentElement.dataset.theme = localStorage.getItem("tsd-theme") || "os";document.body.style.display="none";setTimeout(() => window.app?app.showPage():document.body.style.removeProperty("display"),500)</script><header class="tsd-page-toolbar">
+<div class="tsd-toolbar-contents container"><a href="../index.html" class="title">@neon-exchange/api-client-typescript - v7.0.0</a>
+<div id="tsd-toolbar-links"></div><button id="tsd-search-trigger" class="tsd-widget" aria-label="Search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-search"></use></svg></button><dialog id="tsd-search" aria-label="Search"><input role="combobox" id="tsd-search-input" aria-controls="tsd-search-results" aria-autocomplete="list" aria-expanded="true" autocapitalize="off" autocomplete="off" placeholder="Search the docs" maxLength="100"/>
+<ul role="listbox" id="tsd-search-results"></ul>
+<div id="tsd-search-status" aria-live="polite" aria-atomic="true">
+<div>Preparing search index...</div></div></dialog><a href="#" class="tsd-widget menu" id="tsd-toolbar-menu-trigger" data-toggle="menu" aria-label="Menu"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-menu"></use></svg></a></div></header>
+<div class="container container-main">
+<div class="col-content">
+<div class="tsd-page-title">
+<ul class="tsd-breadcrumb" aria-label="Breadcrumb">
+<li><a href="../modules/index.html">index</a></li>
+<li><a href="" aria-current="page">RailsClient</a></li></ul>
+<h1>Class RailsClient</h1></div>
+<section class="tsd-panel tsd-comment">
+<div class="tsd-comment tsd-typography"><p>Flat public API composed from independent Rails domains.</p>
+</div></section>
+<section class="tsd-panel tsd-hierarchy" data-refl="2311">
+<h4>Hierarchy</h4>
+<ul class="tsd-hierarchy">
+<li class="tsd-hierarchy-item"><span class="tsd-signature-type">RailsBaseClient</span>
+<ul class="tsd-hierarchy">
+<li class="tsd-hierarchy-item"><span class="tsd-hierarchy-target">RailsClient</span></li></ul></li></ul></section><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L71">client/rails/client.ts:71</a></li></ul></aside>
+<section class="tsd-panel-group tsd-index-group">
+<section class="tsd-panel tsd-index-panel">
+<details class="tsd-index-content tsd-accordion" open><summary class="tsd-accordion-summary tsd-index-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
+<h5 class="tsd-index-heading uppercase">Index</h5></summary>
+<div class="tsd-accordion-details">
+<section class="tsd-index-section">
+<h3 class="tsd-index-heading tsd-anchor-link" id="constructors">Constructors<a href="#constructors" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<div class="tsd-index-list"><a href="#constructor" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Constructor"><use href="../assets/icons.svg#icon-512"></use></svg><span>constructor</span></a>
+</div></section>
+<section class="tsd-index-section">
+<h3 class="tsd-index-heading tsd-anchor-link" id="methods">Methods<a href="#methods" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<div class="tsd-index-list"><a href="#acceptcustomerterms" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>accept<wbr/>Customer<wbr/>Terms</span></a>
+<a href="#answercompliancerequest" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>answer<wbr/>Compliance<wbr/>Request</span></a>
+<a href="#cancelquote" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>cancel<wbr/>Quote</span></a>
+<a href="#canceltransaction" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>cancel<wbr/>Transaction</span></a>
+<a href="#cancelwebhooksubscription" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>cancel<wbr/>Webhook<wbr/>Subscription</span></a>
+<a href="#confirmbuy" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>confirm<wbr/>Buy</span></a>
+<a href="#confirmpersonalinformation" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>confirm<wbr/>Personal<wbr/>Information</span></a>
+<a href="#confirmsell" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>confirm<wbr/>Sell</span></a>
+<a href="#createcustomer" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>Customer</span></a>
+<a href="#createdryquote" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>Dry<wbr/>Quote</span></a>
+<a href="#createquote" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>Quote</span></a>
+<a href="#createwalletchallenge" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>Wallet<wbr/>Challenge</span></a>
+<a href="#createwebhooksubscription" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>Webhook<wbr/>Subscription</span></a>
+<a href="#filldhpool" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>fill<wbr/>Dh<wbr/>Pool</span></a>
+<a href="#getapikey" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Api<wbr/>Key</span></a>
+<a href="#getassetrates" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Asset<wbr/>Rates</span></a>
+<a href="#getblockchainfees" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Blockchain<wbr/>Fees</span></a>
+<a href="#getcompliancerequirements" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Compliance<wbr/>Requirements</span></a>
+<a href="#getcustomer" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Customer</span></a>
+<a href="#getcustomerkyc" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Customer<wbr/>Kyc</span></a>
+<a href="#getcustomerterms" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Customer<wbr/>Terms</span></a>
+<a href="#getopenapi" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Open<wbr/>Api</span></a>
+<a href="#getpartner" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Partner</span></a>
+<a href="#getquote" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Quote</span></a>
+<a href="#initiatecustomerkyc" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>initiate<wbr/>Customer<wbr/>Kyc</span></a>
+<a href="#iteratetransaction" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>iterate<wbr/>Transaction</span></a>
+<a href="#listapikeys" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>list<wbr/>Api<wbr/>Keys</span></a>
+<a href="#listblockchains" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>list<wbr/>Blockchains</span></a>
+<a href="#listcustomers" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>list<wbr/>Customers</span></a>
+<a href="#listorders" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>list<wbr/>Orders</span></a>
+<a href="#listpaymentmethods" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>list<wbr/>Payment<wbr/>Methods</span></a>
+<a href="#listquotes" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>list<wbr/>Quotes</span></a>
+<a href="#listwallets" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>list<wbr/>Wallets</span></a>
+<a href="#listwebhookdeliveries" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>list<wbr/>Webhook<wbr/>Deliveries</span></a>
+<a href="#listwebhooksubscriptions" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>list<wbr/>Webhook<wbr/>Subscriptions</span></a>
+<a href="#preparetransaction" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>prepare<wbr/>Transaction</span></a>
+<a href="#recalculatequote" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>recalculate<wbr/>Quote</span></a>
+<a href="#reconfirmquote" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>reconfirm<wbr/>Quote</span></a>
+<a href="#registerwallet" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>register<wbr/>Wallet</span></a>
+<a href="#revokeapikey" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>revoke<wbr/>Api<wbr/>Key</span></a>
+<a href="#rotatewebhooksecret" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>rotate<wbr/>Webhook<wbr/>Secret</span></a>
+<a href="#signpayload" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>sign<wbr/>Payload</span></a>
+<a href="#submitcompliancedocuments" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>submit<wbr/>Compliance<wbr/>Documents</span></a>
+<a href="#submitsourceoffunds" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>submit<wbr/>Source<wbr/>Of<wbr/>Funds</span></a>
+<a href="#verifybankaccount" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>verify<wbr/>Bank<wbr/>Account</span></a>
+</div></section></div></details></section></section>
+<details class="tsd-panel-group tsd-member-group tsd-accordion" open><summary class="tsd-accordion-summary" data-key="section-Constructors"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
+<h2 class="tsd-anchor-link" id="constructors-1">Constructors<a href="#constructors-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h2></summary>
+<section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="constructor"><span>constructor</span><a href="#constructor" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="constructorrailsclient"><span class="tsd-signature-keyword">new</span> <span class="tsd-kind-constructor-signature">RailsClient</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">opts</span><span class="tsd-signature-symbol">:</span> <a href="../interfaces/client_environments.EnvironmentConfig.html" class="tsd-signature-type tsd-kind-interface">EnvironmentConfig</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">getCredentials</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">()</span> <span class="tsd-signature-symbol">=&gt;</span> <span class="tsd-signature-type">RequestCredentials</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">headers</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">Record</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">getSigningKey</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-symbol">()</span> <span class="tsd-signature-symbol">=&gt;</span> <span class="tsd-signature-type">APIKey</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <a href="" class="tsd-signature-type tsd-kind-class">RailsClient</a><a href="#constructorrailsclient" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">opts</span>: <a href="../interfaces/client_environments.EnvironmentConfig.html" class="tsd-signature-type tsd-kind-interface">EnvironmentConfig</a></span></li>
+<li><span><span class="tsd-kind-parameter">getCredentials</span>: <span class="tsd-signature-symbol">()</span> <span class="tsd-signature-symbol">=&gt;</span> <span class="tsd-signature-type">RequestCredentials</span></span></li>
+<li><span><span class="tsd-kind-parameter">headers</span>: <span class="tsd-signature-type">Record</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol"> = {}</span></span></li>
+<li><span><span class="tsd-kind-parameter">getSigningKey</span>: <span class="tsd-signature-symbol">()</span> <span class="tsd-signature-symbol">=&gt;</span> <span class="tsd-signature-type">APIKey</span><span class="tsd-signature-symbol"> = ...</span></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <a href="" class="tsd-signature-type tsd-kind-class">RailsClient</a></h4><aside class="tsd-sources">
+<p>Overrides RailsBaseClient.constructor</p>
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L78">client/rails/client.ts:78</a></li></ul></aside></div></li></ul></section></section></details>
+<details class="tsd-panel-group tsd-member-group tsd-accordion" open><summary class="tsd-accordion-summary" data-key="section-Methods"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
+<h2 class="tsd-anchor-link" id="methods-1">Methods<a href="#methods-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h2></summary>
+<section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="acceptcustomerterms"><span>accept<wbr/>Customer<wbr/>Terms</span><a href="#acceptcustomerterms" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="acceptcustomerterms-1"><span class="tsd-kind-call-signature">acceptCustomerTerms</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">customerId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">body</span><span class="tsd-signature-symbol">:</span> <a href="../interfaces/index.RailsTermsAcceptanceRequest.html" class="tsd-signature-type tsd-kind-interface">RailsTermsAcceptanceRequest</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsTermsAcceptanceResponse.html" class="tsd-signature-type tsd-kind-interface">RailsTermsAcceptanceResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#acceptcustomerterms-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">customerId</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><span class="tsd-kind-parameter">body</span>: <a href="../interfaces/index.RailsTermsAcceptanceRequest.html" class="tsd-signature-type tsd-kind-interface">RailsTermsAcceptanceRequest</a></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsTermsAcceptanceResponse.html" class="tsd-signature-type tsd-kind-interface">RailsTermsAcceptanceResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L160">client/rails/client.ts:160</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="answercompliancerequest"><span>answer<wbr/>Compliance<wbr/>Request</span><a href="#answercompliancerequest" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="answercompliancerequest-1"><span class="tsd-kind-call-signature">answerComplianceRequest</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">customerId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">requestId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">body</span><span class="tsd-signature-symbol">:</span> <a href="../interfaces/index.RailsAnswerComplianceRequest.html" class="tsd-signature-type tsd-kind-interface">RailsAnswerComplianceRequest</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsAnswerComplianceResponse.html" class="tsd-signature-type tsd-kind-interface">RailsAnswerComplianceResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#answercompliancerequest-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">customerId</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><span class="tsd-kind-parameter">requestId</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><span class="tsd-kind-parameter">body</span>: <a href="../interfaces/index.RailsAnswerComplianceRequest.html" class="tsd-signature-type tsd-kind-interface">RailsAnswerComplianceRequest</a></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsAnswerComplianceResponse.html" class="tsd-signature-type tsd-kind-interface">RailsAnswerComplianceResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L190">client/rails/client.ts:190</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="cancelquote"><span>cancel<wbr/>Quote</span><a href="#cancelquote" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="cancelquote-1"><span class="tsd-kind-call-signature">cancelQuote</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">customerId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">quoteId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsQuoteResponse.html" class="tsd-signature-type tsd-kind-interface">RailsQuoteResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#cancelquote-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">customerId</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><span class="tsd-kind-parameter">quoteId</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsQuoteResponse.html" class="tsd-signature-type tsd-kind-interface">RailsQuoteResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L277">client/rails/client.ts:277</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
+<h3 class="tsd-anchor-link" id="canceltransaction"><span>cancel<wbr/>Transaction</span><a href="#canceltransaction" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures tsd-is-inherited">
+<li class="tsd-is-inherited">
+<div class="tsd-signature tsd-anchor-link" id="canceltransaction-1"><span class="tsd-kind-call-signature">cancelTransaction</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">body</span><span class="tsd-signature-symbol">:</span> <a href="../interfaces/index.RailsMpcSignedPayloadRequest.html" class="tsd-signature-type tsd-kind-interface">RailsMpcSignedPayloadRequest</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsCancelTransactionResponse.html" class="tsd-signature-type tsd-kind-interface">RailsCancelTransactionResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#canceltransaction-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">body</span>: <a href="../interfaces/index.RailsMpcSignedPayloadRequest.html" class="tsd-signature-type tsd-kind-interface">RailsMpcSignedPayloadRequest</a></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsCancelTransactionResponse.html" class="tsd-signature-type tsd-kind-interface">RailsCancelTransactionResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<p>Inherited from RailsBaseClient.cancelTransaction</p>
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/base.ts#L258">client/rails/base.ts:258</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="cancelwebhooksubscription"><span>cancel<wbr/>Webhook<wbr/>Subscription</span><a href="#cancelwebhooksubscription" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="cancelwebhooksubscription-1"><span class="tsd-kind-call-signature">cancelWebhookSubscription</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">subscriptionId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsWebhookSubscriptionResponse.html" class="tsd-signature-type tsd-kind-interface">RailsWebhookSubscriptionResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#cancelwebhooksubscription-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">subscriptionId</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsWebhookSubscriptionResponse.html" class="tsd-signature-type tsd-kind-interface">RailsWebhookSubscriptionResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L338">client/rails/client.ts:338</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="confirmbuy"><span>confirm<wbr/>Buy</span><a href="#confirmbuy" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="confirmbuy-1"><span class="tsd-kind-call-signature">confirmBuy</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">customerId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">quoteId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">body</span><span class="tsd-signature-symbol">:</span> <a href="../interfaces/index.RailsQuoteConfirmationRequest.html" class="tsd-signature-type tsd-kind-interface">RailsQuoteConfirmationRequest</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsQuoteResponse.html" class="tsd-signature-type tsd-kind-interface">RailsQuoteResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#confirmbuy-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">customerId</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><span class="tsd-kind-parameter">quoteId</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><span class="tsd-kind-parameter">body</span>: <a href="../interfaces/index.RailsQuoteConfirmationRequest.html" class="tsd-signature-type tsd-kind-interface">RailsQuoteConfirmationRequest</a></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsQuoteResponse.html" class="tsd-signature-type tsd-kind-interface">RailsQuoteResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L285">client/rails/client.ts:285</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="confirmpersonalinformation"><span>confirm<wbr/>Personal<wbr/>Information</span><a href="#confirmpersonalinformation" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="confirmpersonalinformation-1"><span class="tsd-kind-call-signature">confirmPersonalInformation</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">customerId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">body</span><span class="tsd-signature-symbol">:</span> <a href="../interfaces/index.RailsPersonalInformationRequest.html" class="tsd-signature-type tsd-kind-interface">RailsPersonalInformationRequest</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsPersonalInformationResponse.html" class="tsd-signature-type tsd-kind-interface">RailsPersonalInformationResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#confirmpersonalinformation-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">customerId</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><span class="tsd-kind-parameter">body</span>: <a href="../interfaces/index.RailsPersonalInformationRequest.html" class="tsd-signature-type tsd-kind-interface">RailsPersonalInformationRequest</a></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsPersonalInformationResponse.html" class="tsd-signature-type tsd-kind-interface">RailsPersonalInformationResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L174">client/rails/client.ts:174</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="confirmsell"><span>confirm<wbr/>Sell</span><a href="#confirmsell" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="confirmsell-1"><span class="tsd-kind-call-signature">confirmSell</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">customerId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">quoteId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">body</span><span class="tsd-signature-symbol">:</span> <a href="../types/index.RailsConfirmSellRequest.html" class="tsd-signature-type tsd-kind-type-alias">RailsConfirmSellRequest</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsQuoteResponse.html" class="tsd-signature-type tsd-kind-interface">RailsQuoteResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#confirmsell-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">customerId</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><span class="tsd-kind-parameter">quoteId</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><span class="tsd-kind-parameter">body</span>: <a href="../types/index.RailsConfirmSellRequest.html" class="tsd-signature-type tsd-kind-type-alias">RailsConfirmSellRequest</a></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsQuoteResponse.html" class="tsd-signature-type tsd-kind-interface">RailsQuoteResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L294">client/rails/client.ts:294</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="createcustomer"><span>create<wbr/>Customer</span><a href="#createcustomer" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="createcustomer-1"><span class="tsd-kind-call-signature">createCustomer</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">body</span><span class="tsd-signature-symbol">:</span> <a href="../interfaces/index.RailsCustomerCreation.html" class="tsd-signature-type tsd-kind-interface">RailsCustomerCreation</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsCreatedCustomer.html" class="tsd-signature-type tsd-kind-interface">RailsCreatedCustomer</a><span class="tsd-signature-symbol">&gt;</span><a href="#createcustomer-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">body</span>: <a href="../interfaces/index.RailsCustomerCreation.html" class="tsd-signature-type tsd-kind-interface">RailsCustomerCreation</a></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsCreatedCustomer.html" class="tsd-signature-type tsd-kind-interface">RailsCreatedCustomer</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L134">client/rails/client.ts:134</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="createdryquote"><span>create<wbr/>Dry<wbr/>Quote</span><a href="#createdryquote" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="createdryquote-1"><span class="tsd-kind-call-signature">createDryQuote</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">customerId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">body</span><span class="tsd-signature-symbol">:</span> <a href="../types/index.RailsQuoteRequest.html" class="tsd-signature-type tsd-kind-type-alias">RailsQuoteRequest</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsQuoteEstimationResponse.html" class="tsd-signature-type tsd-kind-interface">RailsQuoteEstimationResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#createdryquote-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">customerId</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><span class="tsd-kind-parameter">body</span>: <a href="../types/index.RailsQuoteRequest.html" class="tsd-signature-type tsd-kind-type-alias">RailsQuoteRequest</a></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsQuoteEstimationResponse.html" class="tsd-signature-type tsd-kind-interface">RailsQuoteEstimationResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L262">client/rails/client.ts:262</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="createquote"><span>create<wbr/>Quote</span><a href="#createquote" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="createquote-1"><span class="tsd-kind-call-signature">createQuote</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">customerId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">body</span><span class="tsd-signature-symbol">:</span> <a href="../types/index.RailsQuoteRequest.html" class="tsd-signature-type tsd-kind-type-alias">RailsQuoteRequest</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsQuoteResponse.html" class="tsd-signature-type tsd-kind-interface">RailsQuoteResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#createquote-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">customerId</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><span class="tsd-kind-parameter">body</span>: <a href="../types/index.RailsQuoteRequest.html" class="tsd-signature-type tsd-kind-type-alias">RailsQuoteRequest</a></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsQuoteResponse.html" class="tsd-signature-type tsd-kind-interface">RailsQuoteResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L254">client/rails/client.ts:254</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="createwalletchallenge"><span>create<wbr/>Wallet<wbr/>Challenge</span><a href="#createwalletchallenge" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="createwalletchallenge-1"><span class="tsd-kind-call-signature">createWalletChallenge</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">customerId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">body</span><span class="tsd-signature-symbol">:</span> <a href="../interfaces/index.RailsWalletChallengeRequest.html" class="tsd-signature-type tsd-kind-interface">RailsWalletChallengeRequest</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsWalletChallengeResponse.html" class="tsd-signature-type tsd-kind-interface">RailsWalletChallengeResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#createwalletchallenge-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">customerId</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><span class="tsd-kind-parameter">body</span>: <a href="../interfaces/index.RailsWalletChallengeRequest.html" class="tsd-signature-type tsd-kind-interface">RailsWalletChallengeRequest</a></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsWalletChallengeResponse.html" class="tsd-signature-type tsd-kind-interface">RailsWalletChallengeResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L212">client/rails/client.ts:212</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="createwebhooksubscription"><span>create<wbr/>Webhook<wbr/>Subscription</span><a href="#createwebhooksubscription" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="createwebhooksubscription-1"><span class="tsd-kind-call-signature">createWebhookSubscription</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">body</span><span class="tsd-signature-symbol">:</span> <a href="../interfaces/index.RailsWebhookSubscriptionCreationRequest.html" class="tsd-signature-type tsd-kind-interface">RailsWebhookSubscriptionCreationRequest</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsIssuedWebhookSubscriptionResponse.html" class="tsd-signature-type tsd-kind-interface">RailsIssuedWebhookSubscriptionResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#createwebhooksubscription-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">body</span>: <a href="../interfaces/index.RailsWebhookSubscriptionCreationRequest.html" class="tsd-signature-type tsd-kind-interface">RailsWebhookSubscriptionCreationRequest</a></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsIssuedWebhookSubscriptionResponse.html" class="tsd-signature-type tsd-kind-interface">RailsIssuedWebhookSubscriptionResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L331">client/rails/client.ts:331</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
+<h3 class="tsd-anchor-link" id="filldhpool"><span>fill<wbr/>Dh<wbr/>Pool</span><a href="#filldhpool" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures tsd-is-inherited">
+<li class="tsd-is-inherited">
+<div class="tsd-signature tsd-anchor-link" id="filldhpool-1"><span class="tsd-kind-call-signature">fillDhPool</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">body</span><span class="tsd-signature-symbol">:</span> <a href="../interfaces/index.RailsDhPoolRequest.html" class="tsd-signature-type tsd-kind-interface">RailsDhPoolRequest</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsDhPoolResponse.html" class="tsd-signature-type tsd-kind-interface">RailsDhPoolResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#filldhpool-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">body</span>: <a href="../interfaces/index.RailsDhPoolRequest.html" class="tsd-signature-type tsd-kind-interface">RailsDhPoolRequest</a></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsDhPoolResponse.html" class="tsd-signature-type tsd-kind-interface">RailsDhPoolResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<p>Inherited from RailsBaseClient.fillDhPool</p>
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/base.ts#L233">client/rails/base.ts:233</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
+<h3 class="tsd-anchor-link" id="getapikey"><span>get<wbr/>Api<wbr/>Key</span><a href="#getapikey" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures tsd-is-inherited">
+<li class="tsd-is-inherited">
+<div class="tsd-signature tsd-anchor-link" id="getapikey-1"><span class="tsd-kind-call-signature">getApiKey</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">apiKeyId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsCredentialResponse.html" class="tsd-signature-type tsd-kind-interface">RailsCredentialResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#getapikey-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">apiKeyId</span>: <span class="tsd-signature-type">string</span></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsCredentialResponse.html" class="tsd-signature-type tsd-kind-interface">RailsCredentialResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<p>Inherited from RailsBaseClient.getApiKey</p>
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/base.ts#L217">client/rails/base.ts:217</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="getassetrates"><span>get<wbr/>Asset<wbr/>Rates</span><a href="#getassetrates" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="getassetrates-1"><span class="tsd-kind-call-signature">getAssetRates</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsGetAssetRatesResponse.html" class="tsd-signature-type tsd-kind-interface">RailsGetAssetRatesResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#getassetrates-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsGetAssetRatesResponse.html" class="tsd-signature-type tsd-kind-interface">RailsGetAssetRatesResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L323">client/rails/client.ts:323</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
+<h3 class="tsd-anchor-link" id="getblockchainfees"><span>get<wbr/>Blockchain<wbr/>Fees</span><a href="#getblockchainfees" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures tsd-is-inherited">
+<li class="tsd-is-inherited">
+<div class="tsd-signature tsd-anchor-link" id="getblockchainfees-1"><span class="tsd-kind-call-signature">getBlockchainFees</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">blockchain</span><span class="tsd-signature-symbol">:</span> <a href="../types/index.RailsBlockchain.html" class="tsd-signature-type tsd-kind-type-alias">RailsBlockchain</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsGetBlockchainFeesResponse.html" class="tsd-signature-type tsd-kind-interface">RailsGetBlockchainFeesResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#getblockchainfees-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">blockchain</span>: <a href="../types/index.RailsBlockchain.html" class="tsd-signature-type tsd-kind-type-alias">RailsBlockchain</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsGetBlockchainFeesResponse.html" class="tsd-signature-type tsd-kind-interface">RailsGetBlockchainFeesResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<p>Inherited from RailsBaseClient.getBlockchainFees</p>
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/base.ts#L247">client/rails/base.ts:247</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="getcompliancerequirements"><span>get<wbr/>Compliance<wbr/>Requirements</span><a href="#getcompliancerequirements" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="getcompliancerequirements-1"><span class="tsd-kind-call-signature">getComplianceRequirements</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">customerId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsComplianceRequirements.html" class="tsd-signature-type tsd-kind-interface">RailsComplianceRequirements</a><span class="tsd-signature-symbol">&gt;</span><a href="#getcompliancerequirements-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">customerId</span>: <span class="tsd-signature-type">string</span></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsComplianceRequirements.html" class="tsd-signature-type tsd-kind-interface">RailsComplianceRequirements</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L168">client/rails/client.ts:168</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="getcustomer"><span>get<wbr/>Customer</span><a href="#getcustomer" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="getcustomer-1"><span class="tsd-kind-call-signature">getCustomer</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">customerId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsCustomer.html" class="tsd-signature-type tsd-kind-interface">RailsCustomer</a><span class="tsd-signature-symbol">&gt;</span><a href="#getcustomer-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">customerId</span>: <span class="tsd-signature-type">string</span></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsCustomer.html" class="tsd-signature-type tsd-kind-interface">RailsCustomer</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L141">client/rails/client.ts:141</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="getcustomerkyc"><span>get<wbr/>Customer<wbr/>Kyc</span><a href="#getcustomerkyc" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="getcustomerkyc-1"><span class="tsd-kind-call-signature">getCustomerKyc</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">customerId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsKycStatus.html" class="tsd-signature-type tsd-kind-interface">RailsKycStatus</a><span class="tsd-signature-symbol">&gt;</span><a href="#getcustomerkyc-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">customerId</span>: <span class="tsd-signature-type">string</span></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsKycStatus.html" class="tsd-signature-type tsd-kind-interface">RailsKycStatus</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L145">client/rails/client.ts:145</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="getcustomerterms"><span>get<wbr/>Customer<wbr/>Terms</span><a href="#getcustomerterms" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="getcustomerterms-1"><span class="tsd-kind-call-signature">getCustomerTerms</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">customerId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsGetCustomerTermsResponse.html" class="tsd-signature-type tsd-kind-interface">RailsGetCustomerTermsResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#getcustomerterms-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">customerId</span>: <span class="tsd-signature-type">string</span></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsGetCustomerTermsResponse.html" class="tsd-signature-type tsd-kind-interface">RailsGetCustomerTermsResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L156">client/rails/client.ts:156</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
+<h3 class="tsd-anchor-link" id="getopenapi"><span>get<wbr/>Open<wbr/>Api</span><a href="#getopenapi" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures tsd-is-inherited">
+<li class="tsd-is-inherited">
+<div class="tsd-signature tsd-anchor-link" id="getopenapi-1"><span class="tsd-kind-call-signature">getOpenApi</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/index.RailsOpenApiDocument.html" class="tsd-signature-type tsd-kind-type-alias">RailsOpenApiDocument</a><span class="tsd-signature-symbol">&gt;</span><a href="#getopenapi-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/index.RailsOpenApiDocument.html" class="tsd-signature-type tsd-kind-type-alias">RailsOpenApiDocument</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<p>Inherited from RailsBaseClient.getOpenApi</p>
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/base.ts#L205">client/rails/base.ts:205</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
+<h3 class="tsd-anchor-link" id="getpartner"><span>get<wbr/>Partner</span><a href="#getpartner" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures tsd-is-inherited">
+<li class="tsd-is-inherited">
+<div class="tsd-signature tsd-anchor-link" id="getpartner-1"><span class="tsd-kind-call-signature">getPartner</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsPartner.html" class="tsd-signature-type tsd-kind-interface">RailsPartner</a><span class="tsd-signature-symbol">&gt;</span><a href="#getpartner-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsPartner.html" class="tsd-signature-type tsd-kind-interface">RailsPartner</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<p>Inherited from RailsBaseClient.getPartner</p>
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/base.ts#L209">client/rails/base.ts:209</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="getquote"><span>get<wbr/>Quote</span><a href="#getquote" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="getquote-1"><span class="tsd-kind-call-signature">getQuote</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">customerId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span> <span class="tsd-kind-parameter">quoteId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsQuoteResponse.html" class="tsd-signature-type tsd-kind-interface">RailsQuoteResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#getquote-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">customerId</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><span class="tsd-kind-parameter">quoteId</span>: <span class="tsd-signature-type">string</span></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsQuoteResponse.html" class="tsd-signature-type tsd-kind-interface">RailsQuoteResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L270">client/rails/client.ts:270</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="initiatecustomerkyc"><span>initiate<wbr/>Customer<wbr/>Kyc</span><a href="#initiatecustomerkyc" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="initiatecustomerkyc-1"><span class="tsd-kind-call-signature">initiateCustomerKyc</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">customerId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsKycInitiation.html" class="tsd-signature-type tsd-kind-interface">RailsKycInitiation</a><span class="tsd-signature-symbol">&gt;</span><a href="#initiatecustomerkyc-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">customerId</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsKycInitiation.html" class="tsd-signature-type tsd-kind-interface">RailsKycInitiation</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L149">client/rails/client.ts:149</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
+<h3 class="tsd-anchor-link" id="iteratetransaction"><span>iterate<wbr/>Transaction</span><a href="#iteratetransaction" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures tsd-is-inherited">
+<li class="tsd-is-inherited">
+<div class="tsd-signature tsd-anchor-link" id="iteratetransaction-1"><span class="tsd-kind-call-signature">iterateTransaction</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">body</span><span class="tsd-signature-symbol">:</span> <a href="../interfaces/index.RailsMpcSignedPayloadRequest.html" class="tsd-signature-type tsd-kind-interface">RailsMpcSignedPayloadRequest</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsIterateTransactionResponse.html" class="tsd-signature-type tsd-kind-interface">RailsIterateTransactionResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#iteratetransaction-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">body</span>: <a href="../interfaces/index.RailsMpcSignedPayloadRequest.html" class="tsd-signature-type tsd-kind-interface">RailsMpcSignedPayloadRequest</a></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsIterateTransactionResponse.html" class="tsd-signature-type tsd-kind-interface">RailsIterateTransactionResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<p>Inherited from RailsBaseClient.iterateTransaction</p>
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/base.ts#L251">client/rails/base.ts:251</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
+<h3 class="tsd-anchor-link" id="listapikeys"><span>list<wbr/>Api<wbr/>Keys</span><a href="#listapikeys" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures tsd-is-inherited">
+<li class="tsd-is-inherited">
+<div class="tsd-signature tsd-anchor-link" id="listapikeys-1"><span class="tsd-kind-call-signature">listApiKeys</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsCredentialListResponse.html" class="tsd-signature-type tsd-kind-interface">RailsCredentialListResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#listapikeys-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsCredentialListResponse.html" class="tsd-signature-type tsd-kind-interface">RailsCredentialListResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<p>Inherited from RailsBaseClient.listApiKeys</p>
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/base.ts#L213">client/rails/base.ts:213</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="listblockchains"><span>list<wbr/>Blockchains</span><a href="#listblockchains" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="listblockchains-1"><span class="tsd-kind-call-signature">listBlockchains</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsBlockchains.html" class="tsd-signature-type tsd-kind-interface">RailsBlockchains</a><span class="tsd-signature-symbol">&gt;</span><a href="#listblockchains-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsBlockchains.html" class="tsd-signature-type tsd-kind-interface">RailsBlockchains</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L208">client/rails/client.ts:208</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="listcustomers"><span>list<wbr/>Customers</span><a href="#listcustomers" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="listcustomers-1"><span class="tsd-kind-call-signature">listCustomers</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">filters</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsListCustomersFilters.html" class="tsd-signature-type tsd-kind-interface">RailsListCustomersFilters</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsCustomerPage.html" class="tsd-signature-type tsd-kind-interface">RailsCustomerPage</a><span class="tsd-signature-symbol">&gt;</span><a href="#listcustomers-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">filters</span>: <a href="../interfaces/index.RailsListCustomersFilters.html" class="tsd-signature-type tsd-kind-interface">RailsListCustomersFilters</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsCustomerPage.html" class="tsd-signature-type tsd-kind-interface">RailsCustomerPage</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L128">client/rails/client.ts:128</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="listorders"><span>list<wbr/>Orders</span><a href="#listorders" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="listorders-1"><span class="tsd-kind-call-signature">listOrders</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">filters</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsListOrdersFilters.html" class="tsd-signature-type tsd-kind-interface">RailsListOrdersFilters</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsOrderPage.html" class="tsd-signature-type tsd-kind-interface">RailsOrderPage</a><span class="tsd-signature-symbol">&gt;</span><a href="#listorders-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">filters</span>: <a href="../interfaces/index.RailsListOrdersFilters.html" class="tsd-signature-type tsd-kind-interface">RailsListOrdersFilters</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsOrderPage.html" class="tsd-signature-type tsd-kind-interface">RailsOrderPage</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L319">client/rails/client.ts:319</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="listpaymentmethods"><span>list<wbr/>Payment<wbr/>Methods</span><a href="#listpaymentmethods" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="listpaymentmethods-1"><span class="tsd-kind-call-signature">listPaymentMethods</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">customerId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">filters</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsListPaymentMethodsFilters.html" class="tsd-signature-type tsd-kind-interface">RailsListPaymentMethodsFilters</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsPaymentMethodsResponse.html" class="tsd-signature-type tsd-kind-interface">RailsPaymentMethodsResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#listpaymentmethods-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">customerId</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">filters</span>: <a href="../interfaces/index.RailsListPaymentMethodsFilters.html" class="tsd-signature-type tsd-kind-interface">RailsListPaymentMethodsFilters</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsPaymentMethodsResponse.html" class="tsd-signature-type tsd-kind-interface">RailsPaymentMethodsResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L240">client/rails/client.ts:240</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="listquotes"><span>list<wbr/>Quotes</span><a href="#listquotes" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="listquotes-1"><span class="tsd-kind-call-signature">listQuotes</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">customerId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">filters</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsListQuotesFilters.html" class="tsd-signature-type tsd-kind-interface">RailsListQuotesFilters</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsQuoteHistoryResponse.html" class="tsd-signature-type tsd-kind-interface">RailsQuoteHistoryResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#listquotes-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">customerId</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">filters</span>: <a href="../interfaces/index.RailsListQuotesFilters.html" class="tsd-signature-type tsd-kind-interface">RailsListQuotesFilters</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsQuoteHistoryResponse.html" class="tsd-signature-type tsd-kind-interface">RailsQuoteHistoryResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L247">client/rails/client.ts:247</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="listwallets"><span>list<wbr/>Wallets</span><a href="#listwallets" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="listwallets-1"><span class="tsd-kind-call-signature">listWallets</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">customerId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsAccountWalletsResponse.html" class="tsd-signature-type tsd-kind-interface">RailsAccountWalletsResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#listwallets-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">customerId</span>: <span class="tsd-signature-type">string</span></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsAccountWalletsResponse.html" class="tsd-signature-type tsd-kind-interface">RailsAccountWalletsResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L228">client/rails/client.ts:228</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="listwebhookdeliveries"><span>list<wbr/>Webhook<wbr/>Deliveries</span><a href="#listwebhookdeliveries" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="listwebhookdeliveries-1"><span class="tsd-kind-call-signature">listWebhookDeliveries</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">filters</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsListWebhookDeliveriesFilters.html" class="tsd-signature-type tsd-kind-interface">RailsListWebhookDeliveriesFilters</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsWebhookDeliveryPage.html" class="tsd-signature-type tsd-kind-interface">RailsWebhookDeliveryPage</a><span class="tsd-signature-symbol">&gt;</span><a href="#listwebhookdeliveries-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">filters</span>: <a href="../interfaces/index.RailsListWebhookDeliveriesFilters.html" class="tsd-signature-type tsd-kind-interface">RailsListWebhookDeliveriesFilters</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsWebhookDeliveryPage.html" class="tsd-signature-type tsd-kind-interface">RailsWebhookDeliveryPage</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L352">client/rails/client.ts:352</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="listwebhooksubscriptions"><span>list<wbr/>Webhook<wbr/>Subscriptions</span><a href="#listwebhooksubscriptions" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="listwebhooksubscriptions-1"><span class="tsd-kind-call-signature">listWebhookSubscriptions</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsWebhookSubscriptionsResponse.html" class="tsd-signature-type tsd-kind-interface">RailsWebhookSubscriptionsResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#listwebhooksubscriptions-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsWebhookSubscriptionsResponse.html" class="tsd-signature-type tsd-kind-interface">RailsWebhookSubscriptionsResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L327">client/rails/client.ts:327</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
+<h3 class="tsd-anchor-link" id="preparetransaction"><span>prepare<wbr/>Transaction</span><a href="#preparetransaction" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures tsd-is-inherited">
+<li class="tsd-is-inherited">
+<div class="tsd-signature tsd-anchor-link" id="preparetransaction-1"><span class="tsd-kind-call-signature">prepareTransaction</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">body</span><span class="tsd-signature-symbol">:</span> <a href="../interfaces/index.RailsMpcSignedPayloadRequest.html" class="tsd-signature-type tsd-kind-interface">RailsMpcSignedPayloadRequest</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsPrepareTransactionResponse.html" class="tsd-signature-type tsd-kind-interface">RailsPrepareTransactionResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#preparetransaction-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">body</span>: <a href="../interfaces/index.RailsMpcSignedPayloadRequest.html" class="tsd-signature-type tsd-kind-interface">RailsMpcSignedPayloadRequest</a></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsPrepareTransactionResponse.html" class="tsd-signature-type tsd-kind-interface">RailsPrepareTransactionResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<p>Inherited from RailsBaseClient.prepareTransaction</p>
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/base.ts#L240">client/rails/base.ts:240</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="recalculatequote"><span>recalculate<wbr/>Quote</span><a href="#recalculatequote" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="recalculatequote-1"><span class="tsd-kind-call-signature">recalculateQuote</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">customerId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">quoteId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsQuoteResponse.html" class="tsd-signature-type tsd-kind-interface">RailsQuoteResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#recalculatequote-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">customerId</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><span class="tsd-kind-parameter">quoteId</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsQuoteResponse.html" class="tsd-signature-type tsd-kind-interface">RailsQuoteResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L303">client/rails/client.ts:303</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="reconfirmquote"><span>reconfirm<wbr/>Quote</span><a href="#reconfirmquote" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="reconfirmquote-1"><span class="tsd-kind-call-signature">reconfirmQuote</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">customerId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">quoteId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsQuoteResponse.html" class="tsd-signature-type tsd-kind-interface">RailsQuoteResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#reconfirmquote-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">customerId</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><span class="tsd-kind-parameter">quoteId</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsQuoteResponse.html" class="tsd-signature-type tsd-kind-interface">RailsQuoteResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L311">client/rails/client.ts:311</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="registerwallet"><span>register<wbr/>Wallet</span><a href="#registerwallet" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="registerwallet-1"><span class="tsd-kind-call-signature">registerWallet</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">customerId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">body</span><span class="tsd-signature-symbol">:</span> <a href="../interfaces/index.RailsWalletRegistrationRequest.html" class="tsd-signature-type tsd-kind-interface">RailsWalletRegistrationRequest</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsRegisteredWallet.html" class="tsd-signature-type tsd-kind-interface">RailsRegisteredWallet</a><span class="tsd-signature-symbol">&gt;</span><a href="#registerwallet-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">customerId</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><span class="tsd-kind-parameter">body</span>: <a href="../interfaces/index.RailsWalletRegistrationRequest.html" class="tsd-signature-type tsd-kind-interface">RailsWalletRegistrationRequest</a></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsRegisteredWallet.html" class="tsd-signature-type tsd-kind-interface">RailsRegisteredWallet</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L220">client/rails/client.ts:220</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
+<h3 class="tsd-anchor-link" id="revokeapikey"><span>revoke<wbr/>Api<wbr/>Key</span><a href="#revokeapikey" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures tsd-is-inherited">
+<li class="tsd-is-inherited">
+<div class="tsd-signature tsd-anchor-link" id="revokeapikey-1"><span class="tsd-kind-call-signature">revokeApiKey</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">apiKeyId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsCredentialResponse.html" class="tsd-signature-type tsd-kind-interface">RailsCredentialResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#revokeapikey-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">apiKeyId</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsCredentialResponse.html" class="tsd-signature-type tsd-kind-interface">RailsCredentialResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<p>Inherited from RailsBaseClient.revokeApiKey</p>
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/base.ts#L223">client/rails/base.ts:223</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="rotatewebhooksecret"><span>rotate<wbr/>Webhook<wbr/>Secret</span><a href="#rotatewebhooksecret" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="rotatewebhooksecret-1"><span class="tsd-kind-call-signature">rotateWebhookSecret</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">subscriptionId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsIssuedWebhookSubscriptionResponse.html" class="tsd-signature-type tsd-kind-interface">RailsIssuedWebhookSubscriptionResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#rotatewebhooksecret-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">subscriptionId</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsIssuedWebhookSubscriptionResponse.html" class="tsd-signature-type tsd-kind-interface">RailsIssuedWebhookSubscriptionResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L345">client/rails/client.ts:345</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="signpayload"><span>sign<wbr/>Payload</span><a href="#signpayload" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="signpayload-1"><span class="tsd-kind-call-signature">signPayload</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">payloadAndKind</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">PayloadAndKind</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsMpcSignedPayloadRequest.html" class="tsd-signature-type tsd-kind-interface">RailsMpcSignedPayloadRequest</a><span class="tsd-signature-symbol">&gt;</span><a href="#signpayload-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-comment tsd-typography"><p>Sign a transaction payload using the current MPC API-key session.
+Initializes the runtime and fills signing pools through Rails as needed.
+Does not submit the transaction. Uses protocol camelCase payload fields.</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">payloadAndKind</span>: <span class="tsd-signature-type">PayloadAndKind</span></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsMpcSignedPayloadRequest.html" class="tsd-signature-type tsd-kind-interface">RailsMpcSignedPayloadRequest</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L97">client/rails/client.ts:97</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="submitcompliancedocuments"><span>submit<wbr/>Compliance<wbr/>Documents</span><a href="#submitcompliancedocuments" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="submitcompliancedocuments-1"><span class="tsd-kind-call-signature">submitComplianceDocuments</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">customerId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">requestId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">documents</span><span class="tsd-signature-symbol">:</span> <a href="../types/index.RailsSubmitComplianceDocumentsRequest.html" class="tsd-signature-type tsd-kind-type-alias">RailsSubmitComplianceDocumentsRequest</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsSubmitComplianceDocumentsResponse.html" class="tsd-signature-type tsd-kind-interface">RailsSubmitComplianceDocumentsResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#submitcompliancedocuments-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">customerId</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><span class="tsd-kind-parameter">requestId</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><span class="tsd-kind-parameter">documents</span>: <a href="../types/index.RailsSubmitComplianceDocumentsRequest.html" class="tsd-signature-type tsd-kind-type-alias">RailsSubmitComplianceDocumentsRequest</a></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsSubmitComplianceDocumentsResponse.html" class="tsd-signature-type tsd-kind-interface">RailsSubmitComplianceDocumentsResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L199">client/rails/client.ts:199</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="submitsourceoffunds"><span>submit<wbr/>Source<wbr/>Of<wbr/>Funds</span><a href="#submitsourceoffunds" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="submitsourceoffunds-1"><span class="tsd-kind-call-signature">submitSourceOfFunds</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">customerId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">body</span><span class="tsd-signature-symbol">:</span> <a href="../interfaces/index.RailsSourceOfFunds.html" class="tsd-signature-type tsd-kind-interface">RailsSourceOfFunds</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsSubmitSourceOfFundsResponse.html" class="tsd-signature-type tsd-kind-interface">RailsSubmitSourceOfFundsResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#submitsourceoffunds-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">customerId</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><span class="tsd-kind-parameter">body</span>: <a href="../interfaces/index.RailsSourceOfFunds.html" class="tsd-signature-type tsd-kind-interface">RailsSourceOfFunds</a></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsSubmitSourceOfFundsResponse.html" class="tsd-signature-type tsd-kind-interface">RailsSubmitSourceOfFundsResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L182">client/rails/client.ts:182</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="verifybankaccount"><span>verify<wbr/>Bank<wbr/>Account</span><a href="#verifybankaccount" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="verifybankaccount-1"><span class="tsd-kind-call-signature">verifyBankAccount</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">customerId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">body</span><span class="tsd-signature-symbol">:</span> <a href="../interfaces/index.RailsIbanVerificationRequest.html" class="tsd-signature-type tsd-kind-interface">RailsIbanVerificationRequest</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">options</span><span class="tsd-signature-symbol">?:</span> <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsIbanVerificationResponse.html" class="tsd-signature-type tsd-kind-interface">RailsIbanVerificationResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#verifybankaccount-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">customerId</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><span class="tsd-kind-parameter">body</span>: <a href="../interfaces/index.RailsIbanVerificationRequest.html" class="tsd-signature-type tsd-kind-interface">RailsIbanVerificationRequest</a></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">options</span>: <a href="../interfaces/index.RailsRequestOptions.html" class="tsd-signature-type tsd-kind-interface">RailsRequestOptions</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../interfaces/index.RailsIbanVerificationResponse.html" class="tsd-signature-type tsd-kind-interface">RailsIbanVerificationResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/nash-io/api-client-typescript/blob/2662f276f8381775001cbbc61a754cf5e6d688a0/src/client/rails/client.ts#L232">client/rails/client.ts:232</a></li></ul></aside></div></li></ul></section></section></details></div>
+<div class="col-sidebar">
+<div class="page-menu">
+<div class="tsd-navigation settings">
+<details class="tsd-accordion"><summary class="tsd-accordion-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
+<h3>Settings</h3></summary>
+<div class="tsd-accordion-details">
+<div class="tsd-filter-visibility"><span class="settings-label">Member Visibility</span>
+<ul id="tsd-filter-options">
+<li class="tsd-filter-item"><label class="tsd-filter-input"><input type="checkbox" id="tsd-filter-inherited" name="inherited" checked/><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect class="tsd-checkbox-background" width="30" height="30" x="1" y="1" rx="6" fill="none"></rect><path class="tsd-checkbox-checkmark" d="M8.35422 16.8214L13.2143 21.75L24.6458 10.25" stroke="none" stroke-width="3.5" stroke-linejoin="round" fill="none"></path></svg><span>Inherited</span></label></li></ul></div>
+<div class="tsd-theme-toggle"><label class="settings-label" for="tsd-theme">Theme</label><select id="tsd-theme"><option value="os">OS</option><option value="light">Light</option><option value="dark">Dark</option></select></div></div></details></div>
+<details open class="tsd-accordion tsd-page-navigation"><summary class="tsd-accordion-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
+<h3>On This Page</h3></summary>
+<div class="tsd-accordion-details">
+<details open class="tsd-accordion tsd-page-navigation-section"><summary class="tsd-accordion-summary" data-key="section-Constructors"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>Constructors</summary>
+<div><a href="#constructor"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Constructor"><use href="../assets/icons.svg#icon-512"></use></svg><span>constructor</span></a></div></details>
+<details open class="tsd-accordion tsd-page-navigation-section"><summary class="tsd-accordion-summary" data-key="section-Methods"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>Methods</summary>
+<div><a href="#acceptcustomerterms"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>accept<wbr/>Customer<wbr/>Terms</span></a><a href="#answercompliancerequest"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>answer<wbr/>Compliance<wbr/>Request</span></a><a href="#cancelquote"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>cancel<wbr/>Quote</span></a><a href="#canceltransaction" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>cancel<wbr/>Transaction</span></a><a href="#cancelwebhooksubscription"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>cancel<wbr/>Webhook<wbr/>Subscription</span></a><a href="#confirmbuy"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>confirm<wbr/>Buy</span></a><a href="#confirmpersonalinformation"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>confirm<wbr/>Personal<wbr/>Information</span></a><a href="#confirmsell"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>confirm<wbr/>Sell</span></a><a href="#createcustomer"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>Customer</span></a><a href="#createdryquote"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>Dry<wbr/>Quote</span></a><a href="#createquote"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>Quote</span></a><a href="#createwalletchallenge"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>Wallet<wbr/>Challenge</span></a><a href="#createwebhooksubscription"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>Webhook<wbr/>Subscription</span></a><a href="#filldhpool" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>fill<wbr/>Dh<wbr/>Pool</span></a><a href="#getapikey" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Api<wbr/>Key</span></a><a href="#getassetrates"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Asset<wbr/>Rates</span></a><a href="#getblockchainfees" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Blockchain<wbr/>Fees</span></a><a href="#getcompliancerequirements"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Compliance<wbr/>Requirements</span></a><a href="#getcustomer"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Customer</span></a><a href="#getcustomerkyc"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Customer<wbr/>Kyc</span></a><a href="#getcustomerterms"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Customer<wbr/>Terms</span></a><a href="#getopenapi" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Open<wbr/>Api</span></a><a href="#getpartner" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Partner</span></a><a href="#getquote"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Quote</span></a><a href="#initiatecustomerkyc"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>initiate<wbr/>Customer<wbr/>Kyc</span></a><a href="#iteratetransaction" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>iterate<wbr/>Transaction</span></a><a href="#listapikeys" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>list<wbr/>Api<wbr/>Keys</span></a><a href="#listblockchains"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>list<wbr/>Blockchains</span></a><a href="#listcustomers"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>list<wbr/>Customers</span></a><a href="#listorders"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>list<wbr/>Orders</span></a><a href="#listpaymentmethods"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>list<wbr/>Payment<wbr/>Methods</span></a><a href="#listquotes"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>list<wbr/>Quotes</span></a><a href="#listwallets"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>list<wbr/>Wallets</span></a><a href="#listwebhookdeliveries"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>list<wbr/>Webhook<wbr/>Deliveries</span></a><a href="#listwebhooksubscriptions"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>list<wbr/>Webhook<wbr/>Subscriptions</span></a><a href="#preparetransaction" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>prepare<wbr/>Transaction</span></a><a href="#recalculatequote"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>recalculate<wbr/>Quote</span></a><a href="#reconfirmquote"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>reconfirm<wbr/>Quote</span></a><a href="#registerwallet"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>register<wbr/>Wallet</span></a><a href="#revokeapikey" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>revoke<wbr/>Api<wbr/>Key</span></a><a href="#rotatewebhooksecret"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>rotate<wbr/>Webhook<wbr/>Secret</span></a><a href="#signpayload"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>sign<wbr/>Payload</span></a><a href="#submitcompliancedocuments"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>submit<wbr/>Compliance<wbr/>Documents</span></a><a href="#submitsourceoffunds"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>submit<wbr/>Source<wbr/>Of<wbr/>Funds</span></a><a href="#verifybankaccount"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>verify<wbr/>Bank<wbr/>Account</span></a></div></details></div></details></div>
+<div class="site-menu">
+<nav class="tsd-navigation"><a href="../modules.html">@neon-exchange/api-client-typescript - v7.0.0</a>
+<ul class="tsd-small-nested-navigation" id="tsd-nav-container">
+<li>Loading...</li></ul></nav></div></div></div><footer>
+<p class="tsd-generator">Generated using <a href="https://typedoc.org/" target="_blank">TypeDoc</a></p></footer>
+<div class="overlay"></div></body></html>
